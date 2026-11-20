@@ -23,4 +23,6 @@ save("tuningWord.mat", "tuningWord");
 sin_Bits=10;
 sinLevels = 0:2^sin_Bits-1;
 sinLuT = (sin(2*pi*sinLevels/2^sin_Bits) ) ;
-save("sinLuT.mat", "sinLut");
+sinForDACLuT=uint8((sinLuT+1)/2*255);
+save("sinLuT.mat", "sinLuT");
+save("sinForDACLuT.mat","sinForDACLuT")
