@@ -1,0 +1,22 @@
+Task "Create Project" successful.
+Generated logfile: C:\UDC\Master\LANAI\LANAI\HDL\TIMER\hdlsrc\timer_5sec\workflow_task_CreateProject.log
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 14-oct-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Nov 30 13:40:15 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source TIMER_DUT_Xilinx_Vivado_run.tcl -notrace
+### Create new Xilinx Vivado 2026.1 project C:\UDC\Master\LANAI\LANAI\HDL\TIMER\vivado_prj\TIMER_DUT_vivado.xpr
+create_project: Time (s): cpu = 00:00:30 ; elapsed = 00:00:24 . Memory (MB): peak = 584.234 ; gain = 267.863
+### Set Xilinx Vivado 2026.1 project properties
+### Update Xilinx Vivado 2026.1 project with HDL source files
+WARNING: [Vivado 12-818] No files matched '*.tcl'
+### Close Xilinx Vivado 2026.1 project.
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 13:40:42 2026...
+
+Elapsed time is 28.7369 seconds.

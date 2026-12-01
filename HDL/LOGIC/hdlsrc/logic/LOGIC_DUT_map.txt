@@ -1,0 +1,3 @@
+ --> LOGIC_DUT_pkg
+logic/LOGIC_DUT/Configuration --> Configuration_rsvd
+logic/LOGIC_DUT --> LOGIC_DUT
