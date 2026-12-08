@@ -1,0 +1,215 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x4422046D945040FC",
+      "device": "xa7a100tcsg324-1I",
+      "gen_directory": "../../../../ADC_DUT_vivado.gen/sim_1/bd/design_2",
+      "name": "design_2",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "None",
+      "tool_version": "2024.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "HDL_DUT_7segment_0": "",
+      "xlconstant_0": "",
+      "ADC_DUT_0": ""
+    },
+    "ports": {
+      "adc_sdata": {
+        "direction": "I"
+      },
+      "clk": {
+        "direction": "I"
+      },
+      "adc_sclk": {
+        "direction": "O"
+      },
+      "adc_cs": {
+        "direction": "O"
+      },
+      "reset_0": {
+        "direction": "I"
+      },
+      "Anodes_0": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "Catodes_0": {
+        "direction": "O",
+        "left": "6",
+        "right": "0"
+      }
+    },
+    "components": {
+      "HDL_DUT_7segment_0": {
+        "vlnv": "xilinx.com:module_ref:HDL_DUT_7segment:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_2_HDL_DUT_7segment_0_0",
+        "xci_path": "ip\\design_2_HDL_DUT_7segment_0_0\\design_2_HDL_DUT_7segment_0_0.xci",
+        "inst_hier_path": "HDL_DUT_7segment_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "HDL_DUT_7segment",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_enable": {
+            "direction": "I"
+          },
+          "Data": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "ce_out": {
+            "direction": "O"
+          },
+          "Anodes": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "Catodes": {
+            "direction": "O",
+            "left": "6",
+            "right": "0"
+          }
+        }
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "9",
+        "xci_name": "design_2_xlconstant_0_0",
+        "xci_path": "ip\\design_2_xlconstant_0_0\\design_2_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0"
+      },
+      "ADC_DUT_0": {
+        "vlnv": "xilinx.com:module_ref:ADC_DUT:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_2_ADC_DUT_0_0",
+        "xci_path": "ip\\design_2_ADC_DUT_0_0\\design_2_ADC_DUT_0_0.xci",
+        "inst_hier_path": "ADC_DUT_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "ADC_DUT",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_enable": {
+            "direction": "I"
+          },
+          "SDATA": {
+            "direction": "I"
+          },
+          "trigger": {
+            "direction": "I"
+          },
+          "ce_out": {
+            "direction": "O"
+          },
+          "CS": {
+            "direction": "O"
+          },
+          "SCLK": {
+            "direction": "O"
+          },
+          "val": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "nets": {
+      "ADC_DUT_0_CS": {
+        "ports": [
+          "ADC_DUT_0/CS",
+          "adc_cs"
+        ]
+      },
+      "ADC_DUT_0_SCLK": {
+        "ports": [
+          "ADC_DUT_0/SCLK",
+          "adc_sclk"
+        ]
+      },
+      "ADC_DUT_0_val": {
+        "ports": [
+          "ADC_DUT_0/val",
+          "HDL_DUT_7segment_0/Data"
+        ]
+      },
+      "HDL_DUT_7segment_0_Anodes": {
+        "ports": [
+          "HDL_DUT_7segment_0/Anodes",
+          "Anodes_0"
+        ]
+      },
+      "HDL_DUT_7segment_0_Catodes": {
+        "ports": [
+          "HDL_DUT_7segment_0/Catodes",
+          "Catodes_0"
+        ]
+      },
+      "adc_sdata_1": {
+        "ports": [
+          "adc_sdata",
+          "ADC_DUT_0/SDATA"
+        ]
+      },
+      "clk_1": {
+        "ports": [
+          "clk",
+          "HDL_DUT_7segment_0/clk",
+          "ADC_DUT_0/clk"
+        ]
+      },
+      "reset_0_1": {
+        "ports": [
+          "reset_0",
+          "HDL_DUT_7segment_0/reset",
+          "ADC_DUT_0/reset"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "HDL_DUT_7segment_0/clk_enable",
+          "ADC_DUT_0/clk_enable",
+          "ADC_DUT_0/trigger"
+        ]
+      }
+    }
+  }
+}

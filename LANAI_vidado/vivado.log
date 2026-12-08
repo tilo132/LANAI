@@ -1,34 +1,24 @@
-INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 14-oct-2027.
 #-----------------------------------------------------------
-# Vivado v2026.1 (64-bit)
-# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
-# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
-# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Tue Dec  1 10:05:53 2026
-# Process ID         : 15340
-# Current directory  : C:/UDC/Master/LANAI/LANAI/LANAI_vidado
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent7784 C:\UDC\Master\LANAI\LANAI\LANAI_vidado\LANAI_vidado.xpr
-# Log file           : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/vivado.log
-# Journal file       : C:/UDC/Master/LANAI/LANAI/LANAI_vidado\vivado.jou
-# Running On         : IDEAPAD-5i
-# Platform           : Windows 11
-# Operating System   : 26300
-# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
-# CPU Frequency      : 2496 MHz
-# CPU Physical cores : 8
-# CPU Logical cores  : 12
-# Host memory        : 16890 MB
-# Swap memory        : 1073 MB
-# Total Virtual      : 17964 MB
-# Available Virtual  : 12193 MB
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec  8 13:40:32 2026
+# Process ID: 25880
+# Current directory: C:/Studium/3_LANAI/trabajo/LANAI/LANAI_vidado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent31424 C:\Studium\3_LANAI\trabajo\LANAI\LANAI_vidado\LANAI_vidado.xpr
+# Log file: C:/Studium/3_LANAI/trabajo/LANAI/LANAI_vidado/vivado.log
+# Journal file: C:/Studium/3_LANAI/trabajo/LANAI/LANAI_vidado\vivado.jou
+# Running On        :LAPTOP-0VFGD6EG
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx  
+# CPU Frequency     :2296 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :16040 MB
+# Swap memory       :17521 MB
+# Total Virtual     :33561 MB
+# Available Virtual :2937 MB
 #-----------------------------------------------------------
 start_gui
-open_project C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.xpr
-INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1'.
-Scanning sources...
-Finished scanning sources
-WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
-INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1704] No user IP repositories specified
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
-open_project: Time (s): cpu = 00:01:11 ; elapsed = 00:00:47 . Memory (MB): peak = 1693.570 ; gain = 306.156

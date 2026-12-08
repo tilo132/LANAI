@@ -1,0 +1,25 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.5",
+   "Default View_TopLeft":"-307,2",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x -170 -y 20 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x -170 -y 50 -defaultsOSRD
+preplace port port-id_dac_wr -pg 1 -lvl 3 -x 280 -y 20 -defaultsOSRD
+preplace portBus dac_d -pg 1 -lvl 3 -x 280 -y 120 -defaultsOSRD
+preplace inst DAC_DUT_0 -pg 1 -lvl 2 -x 140 -y 100 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x -70 -y 160 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 1 -x -70 -y 290 -defaultsOSRD
+preplace netloc DAC_DUT_0_D0_7 1 2 1 N 120
+preplace netloc DAC_DUT_0_WR 1 2 1 260 20n
+preplace netloc reset_1 1 0 2 N 50 10
+preplace netloc clk_1 1 0 2 N 20 20
+preplace netloc xlconstant_0_dout 1 1 1 10 100n
+preplace netloc xlconstant_1_dout 1 1 1 20 140n
+levelinfo -pg 1 -170 -70 140 280
+pagesize -pg 1 -db -bbox -sgen -250 0 400 400
+"
+}
+
