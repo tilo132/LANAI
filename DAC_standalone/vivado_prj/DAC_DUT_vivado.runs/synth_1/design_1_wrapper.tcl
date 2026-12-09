@@ -56,6 +56,7 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xa7a100tcsg324-1I
 
@@ -71,7 +72,7 @@ set_property ip_output_repo c:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/viva
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog -library xil_defaultlib c:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+read_verilog -library xil_defaultlib C:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
 add_files C:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.srcs/sources_1/bd/design_1/design_1.bd
 set_property used_in_implementation false [get_files -all c:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.gen/sources_1/bd/design_1/design_1_ooc.xdc]
 
@@ -93,6 +94,8 @@ set_property used_in_implementation false [get_files C:/Studium/3_LANAI/trabajo/
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
+
+read_checkpoint -auto_incremental -incremental C:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

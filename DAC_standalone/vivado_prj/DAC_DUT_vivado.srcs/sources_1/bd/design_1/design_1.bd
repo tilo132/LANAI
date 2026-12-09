@@ -97,7 +97,7 @@
         "inst_hier_path": "xlconstant_1",
         "parameters": {
           "CONST_VAL": {
-            "value": "128"
+            "value": "64"
           },
           "CONST_WIDTH": {
             "value": "8"

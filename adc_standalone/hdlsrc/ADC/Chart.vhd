@@ -105,7 +105,7 @@ BEGIN
     END IF;
     CASE is_Chart IS
       WHEN IN_CLK_HIGH =>
-        IF number_of_flanks = to_unsigned(16#21#, 8) THEN 
+        IF number_of_flanks = to_unsigned(16#1F#, 8) THEN 
           temporalCounter_i1_temp := to_unsigned(16#0#, 4);
           is_Chart_temp := IN_end;
         ELSIF temporalCounter_i1_temp >= to_unsigned(16#3#, 4) THEN 

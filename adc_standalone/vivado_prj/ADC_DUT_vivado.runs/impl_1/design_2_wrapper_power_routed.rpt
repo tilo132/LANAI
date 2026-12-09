@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date             : Tue Dec  8 15:39:15 2026
+| Date             : Wed Dec  9 11:08:47 2026
 | Host             : LAPTOP-0VFGD6EG running 64-bit major release  (build 9200)
 | Command          : report_power -file design_2_wrapper_power_routed.rpt -pb design_2_wrapper_power_summary_routed.pb -rpx design_2_wrapper_power_routed.rpx
 | Design           : design_2_wrapper
@@ -52,13 +52,13 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |     0.001 |        3 |       --- |             --- |
-| Slice Logic    |    <0.001 |      916 |       --- |             --- |
+| Clocks         |    <0.001 |        3 |       --- |             --- |
+| Slice Logic    |    <0.001 |      915 |       --- |             --- |
 |   LUT as Logic |    <0.001 |      653 |     63400 |            1.03 |
 |   Register     |    <0.001 |       68 |    126800 |            0.05 |
 |   CARRY4       |    <0.001 |       91 |     15850 |            0.57 |
 |   Others       |     0.000 |        5 |       --- |             --- |
-| Signals        |    <0.001 |      900 |       --- |             --- |
+| Signals        |    <0.001 |      899 |       --- |             --- |
 | I/O            |     0.002 |       16 |       210 |            7.62 |
 | Static Power   |     0.097 |          |           |                 |
 | Total          |     0.101 |          |           |                 |
@@ -141,7 +141,7 @@ Table of Contents
 | Name             | Power (W) |
 +------------------+-----------+
 | design_2_wrapper |     0.004 |
-|   design_2_i     |     0.002 |
+|   design_2_i     |     0.001 |
 +------------------+-----------+
 
 

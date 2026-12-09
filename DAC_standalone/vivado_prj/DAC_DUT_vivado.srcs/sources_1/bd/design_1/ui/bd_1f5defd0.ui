@@ -14,12 +14,12 @@ preplace inst xlconstant_0 -pg 1 -lvl 1 -x -70 -y 160 -defaultsOSRD
 preplace inst xlconstant_1 -pg 1 -lvl 1 -x -70 -y 290 -defaultsOSRD
 preplace netloc DAC_DUT_0_D0_7 1 2 1 N 120
 preplace netloc DAC_DUT_0_WR 1 2 1 260 20n
-preplace netloc reset_1 1 0 2 N 50 10
 preplace netloc clk_1 1 0 2 N 20 20
+preplace netloc reset_1 1 0 2 N 50 10
 preplace netloc xlconstant_0_dout 1 1 1 10 100n
 preplace netloc xlconstant_1_dout 1 1 1 20 140n
 levelinfo -pg 1 -170 -70 140 280
-pagesize -pg 1 -db -bbox -sgen -250 0 400 400
+pagesize -pg 1 -db -bbox -sgen -260 0 400 400
 "
 }
-
+0

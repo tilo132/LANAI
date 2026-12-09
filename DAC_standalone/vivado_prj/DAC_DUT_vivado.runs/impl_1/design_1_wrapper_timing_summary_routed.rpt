@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Tue Dec  8 15:33:31 2026
+| Date         : Wed Dec  9 10:18:20 2026
 | Host         : LAPTOP-0VFGD6EG running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -report_unconstrained -file design_1_wrapper_timing_summary_routed.rpt -pb design_1_wrapper_timing_summary_routed.pb -rpx design_1_wrapper_timing_summary_routed.rpx -warn_on_violation
 | Design       : design_1_wrapper
@@ -229,7 +229,7 @@ Max Delay Paths
 Slack (MET) :             6.348ns  (required time - arrival time)
   Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CE
+  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CE
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             MWCLK
   Path Type:              Setup (Max at Slow Process Corner)
@@ -261,7 +261,7 @@ Slack (MET) :             6.348ns  (required time - arrival time)
                          net (fo=1, routed)           0.640     7.306    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_One_Step_out1[7]_i_2_n_0
     SLICE_X0Y106         LUT5 (Prop_lut5_I4_O)        0.124     7.430 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_One_Step_out1[7]_i_1/O
                          net (fo=1, routed)           0.568     7.999    design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CE
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CE
   -------------------------------------------------------------------    -------------------
 
                          (clock MWCLK rise edge)     10.000    10.000 r  
@@ -269,10 +269,10 @@ Slack (MET) :             6.348ns  (required time - arrival time)
                          net (fo=0)                   0.000    10.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk_IBUF_inst/O
                          net (fo=8, routed)           2.676    14.088    design_1_i/DAC_DUT_0/inst/clk
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
                          clock pessimism              0.500    14.587    
                          clock uncertainty           -0.035    14.552    
-    SLICE_X0Y106         FDCE (Setup_fdce_C_CE)      -0.205    14.347    design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]
+    SLICE_X0Y106         FDCE (Setup_fdce_C_CE)      -0.205    14.347    design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]
   -------------------------------------------------------------------
                          required time                         14.347    
                          arrival time                          -7.999    
@@ -436,7 +436,7 @@ Slack (MET) :             7.278ns  (required time - arrival time)
   -------------------------------------------------------------------
                          slack                                  7.278    
 
-Slack (MET) :             7.326ns  (required time - arrival time)
+Slack (MET) :             7.319ns  (required time - arrival time)
   Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/D
@@ -444,7 +444,7 @@ Slack (MET) :             7.326ns  (required time - arrival time)
   Path Group:             MWCLK
   Path Type:              Setup (Max at Slow Process Corner)
   Requirement:            10.000ns  (MWCLK rise@10.000ns - MWCLK rise@0.000ns)
-  Data Path Delay:        2.602ns  (logic 0.940ns (36.127%)  route 1.662ns (63.873%))
+  Data Path Delay:        2.609ns  (logic 0.940ns (36.031%)  route 1.669ns (63.969%))
   Logic Levels:           2  (LUT2=1 LUT6=1)
   Clock Path Skew:        -0.068ns (DCD - SCD + CPR)
     Destination Clock Delay (DCD):    4.117ns = ( 14.117 - 10.000 ) 
@@ -468,9 +468,9 @@ Slack (MET) :             7.326ns  (required time - arrival time)
     SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.456     5.065 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/Q
                          net (fo=8, routed)           0.703     5.768    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]
     SLICE_X0Y106         LUT2 (Prop_lut2_I0_O)        0.152     5.920 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3/O
-                         net (fo=2, routed)           0.959     6.879    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3_n_0
-    SLICE_X0Y105         LUT6 (Prop_lut6_I5_O)        0.332     7.211 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_2/O
-                         net (fo=1, routed)           0.000     7.211    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[6]
+                         net (fo=2, routed)           0.966     6.886    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3_n_0
+    SLICE_X0Y105         LUT6 (Prop_lut6_I5_O)        0.332     7.218 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_2/O
+                         net (fo=1, routed)           0.000     7.218    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[6]
     SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/D
   -------------------------------------------------------------------    -------------------
 
@@ -485,20 +485,20 @@ Slack (MET) :             7.326ns  (required time - arrival time)
     SLICE_X0Y105         FDCE (Setup_fdce_C_D)        0.031    14.537    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]
   -------------------------------------------------------------------
                          required time                         14.537    
-                         arrival time                          -7.211    
+                         arrival time                          -7.218    
   -------------------------------------------------------------------
-                         slack                                  7.326    
+                         slack                                  7.319    
 
-Slack (MET) :             7.327ns  (required time - arrival time)
-  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
+Slack (MET) :             7.566ns  (required time - arrival time)
+  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/D
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             MWCLK
   Path Type:              Setup (Max at Slow Process Corner)
   Requirement:            10.000ns  (MWCLK rise@10.000ns - MWCLK rise@0.000ns)
-  Data Path Delay:        2.599ns  (logic 0.940ns (36.164%)  route 1.659ns (63.836%))
-  Logic Levels:           2  (LUT2=1 LUT6=1)
+  Data Path Delay:        2.360ns  (logic 0.580ns (24.576%)  route 1.780ns (75.424%))
+  Logic Levels:           1  (LUT6=1)
   Clock Path Skew:        -0.068ns (DCD - SCD + CPR)
     Destination Clock Delay (DCD):    4.117ns = ( 14.117 - 10.000 ) 
     Source Clock Delay      (SCD):    4.609ns
@@ -516,14 +516,12 @@ Slack (MET) :             7.327ns  (required time - arrival time)
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk_IBUF_inst/O
                          net (fo=8, routed)           3.127     4.609    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
   -------------------------------------------------------------------    -------------------
-    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.456     5.065 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/Q
-                         net (fo=8, routed)           0.703     5.768    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]
-    SLICE_X0Y106         LUT2 (Prop_lut2_I0_O)        0.152     5.920 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3/O
-                         net (fo=2, routed)           0.956     6.876    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3_n_0
-    SLICE_X0Y105         LUT6 (Prop_lut6_I2_O)        0.332     7.208 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[5]_i_1/O
-                         net (fo=1, routed)           0.000     7.208    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[5]
+    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.456     5.065 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/Q
+                         net (fo=7, routed)           1.780     6.845    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[4]
+    SLICE_X0Y105         LUT6 (Prop_lut6_I4_O)        0.124     6.969 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[5]_i_1/O
+                         net (fo=1, routed)           0.000     6.969    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[5]
     SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/D
   -------------------------------------------------------------------    -------------------
 
@@ -538,24 +536,24 @@ Slack (MET) :             7.327ns  (required time - arrival time)
     SLICE_X0Y105         FDCE (Setup_fdce_C_D)        0.029    14.535    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]
   -------------------------------------------------------------------
                          required time                         14.535    
-                         arrival time                          -7.208    
+                         arrival time                          -6.969    
   -------------------------------------------------------------------
-                         slack                                  7.327    
+                         slack                                  7.566    
 
-Slack (MET) :             7.437ns  (required time - arrival time)
-  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
+Slack (MET) :             7.766ns  (required time - arrival time)
+  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/D
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             MWCLK
   Path Type:              Setup (Max at Slow Process Corner)
   Requirement:            10.000ns  (MWCLK rise@10.000ns - MWCLK rise@0.000ns)
-  Data Path Delay:        2.560ns  (logic 0.580ns (22.657%)  route 1.980ns (77.343%))
+  Data Path Delay:        2.103ns  (logic 0.580ns (27.581%)  route 1.523ns (72.419%))
   Logic Levels:           1  (LUT6=1)
-  Clock Path Skew:        0.000ns (DCD - SCD + CPR)
+  Clock Path Skew:        -0.127ns (DCD - SCD + CPR)
     Destination Clock Delay (DCD):    4.088ns = ( 14.088 - 10.000 ) 
-    Source Clock Delay      (SCD):    4.609ns
-    Clock Pessimism Removal (CPR):    0.522ns
+    Source Clock Delay      (SCD):    4.640ns
+    Clock Pessimism Removal (CPR):    0.425ns
   Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
     Total System Jitter     (TSJ):    0.071ns
     Total Input Jitter      (TIJ):    0.000ns
@@ -568,13 +566,13 @@ Slack (MET) :             7.437ns  (required time - arrival time)
     E3                                                0.000     0.000 r  clk (IN)
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           3.127     4.609    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
+                         net (fo=8, routed)           3.158     4.640    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
   -------------------------------------------------------------------    -------------------
-    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.456     5.065 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/Q
-                         net (fo=8, routed)           1.980     7.045    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[3]
-    SLICE_X1Y106         LUT6 (Prop_lut6_I3_O)        0.124     7.169 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1/O
-                         net (fo=1, routed)           0.000     7.169    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1_n_0
+    SLICE_X0Y105         FDCE (Prop_fdce_C_Q)         0.456     5.096 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/Q
+                         net (fo=7, routed)           1.523     6.618    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[5]
+    SLICE_X1Y106         LUT6 (Prop_lut6_I0_O)        0.124     6.742 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1/O
+                         net (fo=1, routed)           0.000     6.742    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1_n_0
     SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/D
   -------------------------------------------------------------------    -------------------
 
@@ -584,14 +582,14 @@ Slack (MET) :             7.437ns  (required time - arrival time)
     E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk_IBUF_inst/O
                          net (fo=8, routed)           2.676    14.088    design_1_i/DAC_DUT_0/inst/u_Counter/clk
     SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
-                         clock pessimism              0.522    14.609    
-                         clock uncertainty           -0.035    14.574    
-    SLICE_X1Y106         FDCE (Setup_fdce_C_D)        0.032    14.606    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]
+                         clock pessimism              0.425    14.512    
+                         clock uncertainty           -0.035    14.477    
+    SLICE_X1Y106         FDCE (Setup_fdce_C_D)        0.032    14.509    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]
   -------------------------------------------------------------------
-                         required time                         14.606    
-                         arrival time                          -7.169    
+                         required time                         14.509    
+                         arrival time                          -6.742    
   -------------------------------------------------------------------
-                         slack                                  7.437    
+                         slack                                  7.766    
 
 Slack (MET) :             7.900ns  (required time - arrival time)
   Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
@@ -695,10 +693,57 @@ Slack (MET) :             0.414ns  (arrival time - required time)
   -------------------------------------------------------------------
                          slack                                  0.414    
 
+Slack (MET) :             0.467ns  (arrival time - required time)
+  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        0.605ns  (logic 0.302ns (49.926%)  route 0.303ns (50.074%))
+  Logic Levels:           2  (LUT2=1 LUT6=1)
+  Clock Path Skew:        0.046ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.022ns
+    Source Clock Delay      (SCD):    1.622ns
+    Clock Pessimism Removal (CPR):    0.354ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
+                         net (fo=8, routed)           1.372     1.622    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.141     1.763 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/Q
+                         net (fo=7, routed)           0.123     1.885    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[1]
+    SLICE_X0Y106         LUT2 (Prop_lut2_I1_O)        0.049     1.934 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3/O
+                         net (fo=2, routed)           0.180     2.115    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]_i_3_n_0
+    SLICE_X0Y105         LUT6 (Prop_lut6_I2_O)        0.112     2.227 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[5]_i_1/O
+                         net (fo=1, routed)           0.000     2.227    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[5]
+    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
+                         net (fo=8, routed)           1.585     2.022    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
+                         clock pessimism             -0.354     1.668    
+    SLICE_X0Y105         FDCE (Hold_fdce_C_D)         0.091     1.759    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]
+  -------------------------------------------------------------------
+                         required time                         -1.759    
+                         arrival time                           2.227    
+  -------------------------------------------------------------------
+                         slack                                  0.467    
+
 Slack (MET) :             0.511ns  (arrival time - required time)
   Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CE
+  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CE
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             MWCLK
   Path Type:              Hold (Min at Fast Process Corner)
@@ -723,7 +768,7 @@ Slack (MET) :             0.511ns  (arrival time - required time)
                          net (fo=7, routed)           0.123     1.885    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[1]
     SLICE_X0Y106         LUT5 (Prop_lut5_I1_O)        0.045     1.930 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_One_Step_out1[7]_i_1/O
                          net (fo=1, routed)           0.176     2.107    design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CE
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CE
   -------------------------------------------------------------------    -------------------
 
                          (clock MWCLK rise edge)      0.000     0.000 r  
@@ -731,9 +776,9 @@ Slack (MET) :             0.511ns  (arrival time - required time)
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
                          net (fo=8, routed)           1.584     2.022    design_1_i/DAC_DUT_0/inst/clk
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
                          clock pessimism             -0.387     1.635    
-    SLICE_X0Y106         FDCE (Hold_fdce_C_CE)       -0.039     1.596    design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]
+    SLICE_X0Y106         FDCE (Hold_fdce_C_CE)       -0.039     1.596    design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]
   -------------------------------------------------------------------
                          required time                         -1.596    
                          arrival time                           2.107    
@@ -785,96 +830,6 @@ Slack (MET) :             0.535ns  (arrival time - required time)
   -------------------------------------------------------------------
                          slack                                  0.535    
 
-Slack (MET) :             0.545ns  (arrival time - required time)
-  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
-                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/D
-                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Path Group:             MWCLK
-  Path Type:              Hold (Min at Fast Process Corner)
-  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
-  Data Path Delay:        0.636ns  (logic 0.186ns (29.231%)  route 0.450ns (70.769%))
-  Logic Levels:           1  (LUT6=1)
-  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
-    Destination Clock Delay (DCD):    2.022ns
-    Source Clock Delay      (SCD):    1.625ns
-    Clock Pessimism Removal (CPR):    0.397ns
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-                         (clock MWCLK rise edge)      0.000     0.000 r  
-    E3                                                0.000     0.000 r  clk (IN)
-                         net (fo=0)                   0.000     0.000    clk
-    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           1.376     1.625    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
-  -------------------------------------------------------------------    -------------------
-    SLICE_X0Y105         FDCE (Prop_fdce_C_Q)         0.141     1.766 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/Q
-                         net (fo=7, routed)           0.450     2.217    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[5]
-    SLICE_X0Y105         LUT6 (Prop_lut6_I5_O)        0.045     2.262 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[5]_i_1/O
-                         net (fo=1, routed)           0.000     2.262    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[5]
-    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/D
-  -------------------------------------------------------------------    -------------------
-
-                         (clock MWCLK rise edge)      0.000     0.000 r  
-    E3                                                0.000     0.000 r  clk (IN)
-                         net (fo=0)                   0.000     0.000    clk
-    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           1.585     2.022    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
-                         clock pessimism             -0.397     1.625    
-    SLICE_X0Y105         FDCE (Hold_fdce_C_D)         0.091     1.716    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]
-  -------------------------------------------------------------------
-                         required time                         -1.716    
-                         arrival time                           2.262    
-  -------------------------------------------------------------------
-                         slack                                  0.545    
-
-Slack (MET) :             0.564ns  (arrival time - required time)
-  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
-                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/D
-                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Path Group:             MWCLK
-  Path Type:              Hold (Min at Fast Process Corner)
-  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
-  Data Path Delay:        0.656ns  (logic 0.186ns (28.336%)  route 0.470ns (71.664%))
-  Logic Levels:           1  (LUT6=1)
-  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
-    Destination Clock Delay (DCD):    2.022ns
-    Source Clock Delay      (SCD):    1.622ns
-    Clock Pessimism Removal (CPR):    0.400ns
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-                         (clock MWCLK rise edge)      0.000     0.000 r  
-    E3                                                0.000     0.000 r  clk (IN)
-                         net (fo=0)                   0.000     0.000    clk
-    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           1.372     1.622    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
-  -------------------------------------------------------------------    -------------------
-    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.141     1.763 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/Q
-                         net (fo=8, routed)           0.470     2.233    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[3]
-    SLICE_X1Y106         LUT6 (Prop_lut6_I3_O)        0.045     2.278 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[4]_i_1/O
-                         net (fo=1, routed)           0.000     2.278    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[4]
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/D
-  -------------------------------------------------------------------    -------------------
-
-                         (clock MWCLK rise edge)      0.000     0.000 r  
-    E3                                                0.000     0.000 r  clk (IN)
-                         net (fo=0)                   0.000     0.000    clk
-    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           1.584     2.022    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
-                         clock pessimism             -0.400     1.622    
-    SLICE_X1Y106         FDCE (Hold_fdce_C_D)         0.092     1.714    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]
-  -------------------------------------------------------------------
-                         required time                         -1.714    
-                         arrival time                           2.278    
-  -------------------------------------------------------------------
-                         slack                                  0.564    
-
 Slack (MET) :             0.578ns  (arrival time - required time)
   Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
@@ -919,6 +874,96 @@ Slack (MET) :             0.578ns  (arrival time - required time)
                          arrival time                           2.338    
   -------------------------------------------------------------------
                          slack                                  0.578    
+
+Slack (MET) :             0.585ns  (arrival time - required time)
+  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        0.677ns  (logic 0.186ns (27.492%)  route 0.491ns (72.508%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.022ns
+    Source Clock Delay      (SCD):    1.622ns
+    Clock Pessimism Removal (CPR):    0.400ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
+                         net (fo=8, routed)           1.372     1.622    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.141     1.763 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/Q
+                         net (fo=8, routed)           0.491     2.253    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[3]
+    SLICE_X1Y106         LUT6 (Prop_lut6_I3_O)        0.045     2.298 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[4]_i_1/O
+                         net (fo=1, routed)           0.000     2.298    design_1_i/DAC_DUT_0/inst/u_Counter/Switch_out1_dtc[4]
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
+                         net (fo=8, routed)           1.584     2.022    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
+                         clock pessimism             -0.400     1.622    
+    SLICE_X1Y106         FDCE (Hold_fdce_C_D)         0.092     1.714    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]
+  -------------------------------------------------------------------
+                         required time                         -1.714    
+                         arrival time                           2.298    
+  -------------------------------------------------------------------
+                         slack                                  0.585    
+
+Slack (MET) :             0.597ns  (arrival time - required time)
+  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        0.689ns  (logic 0.186ns (27.001%)  route 0.503ns (72.999%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.022ns
+    Source Clock Delay      (SCD):    1.622ns
+    Clock Pessimism Removal (CPR):    0.400ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
+                         net (fo=8, routed)           1.372     1.622    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X1Y106         FDCE (Prop_fdce_C_Q)         0.141     1.763 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/Q
+                         net (fo=7, routed)           0.503     2.266    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[4]
+    SLICE_X1Y106         LUT6 (Prop_lut6_I2_O)        0.045     2.311 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1/O
+                         net (fo=1, routed)           0.000     2.311    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1_n_0
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
+                         net (fo=8, routed)           1.584     2.022    design_1_i/DAC_DUT_0/inst/u_Counter/clk
+    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
+                         clock pessimism             -0.400     1.622    
+    SLICE_X1Y106         FDCE (Hold_fdce_C_D)         0.092     1.714    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -1.714    
+                         arrival time                           2.311    
+  -------------------------------------------------------------------
+                         slack                                  0.597    
 
 Slack (MET) :             0.608ns  (arrival time - required time)
   Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
@@ -965,51 +1010,6 @@ Slack (MET) :             0.608ns  (arrival time - required time)
   -------------------------------------------------------------------
                          slack                                  0.608    
 
-Slack (MET) :             0.612ns  (arrival time - required time)
-  Source:                 design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/C
-                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/D
-                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Path Group:             MWCLK
-  Path Type:              Hold (Min at Fast Process Corner)
-  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
-  Data Path Delay:        0.747ns  (logic 0.186ns (24.909%)  route 0.561ns (75.091%))
-  Logic Levels:           1  (LUT6=1)
-  Clock Path Skew:        0.043ns (DCD - SCD - CPR)
-    Destination Clock Delay (DCD):    2.022ns
-    Source Clock Delay      (SCD):    1.625ns
-    Clock Pessimism Removal (CPR):    0.354ns
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-                         (clock MWCLK rise edge)      0.000     0.000 r  
-    E3                                                0.000     0.000 r  clk (IN)
-                         net (fo=0)                   0.000     0.000    clk
-    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           1.376     1.625    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X0Y105         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/C
-  -------------------------------------------------------------------    -------------------
-    SLICE_X0Y105         FDCE (Prop_fdce_C_Q)         0.141     1.766 f  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/Q
-                         net (fo=7, routed)           0.561     2.327    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[6]
-    SLICE_X1Y106         LUT6 (Prop_lut6_I1_O)        0.045     2.372 r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1/O
-                         net (fo=1, routed)           0.000     2.372    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1[0]_i_1_n_0
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/D
-  -------------------------------------------------------------------    -------------------
-
-                         (clock MWCLK rise edge)      0.000     0.000 r  
-    E3                                                0.000     0.000 r  clk (IN)
-                         net (fo=0)                   0.000     0.000    clk
-    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
-                         net (fo=8, routed)           1.584     2.022    design_1_i/DAC_DUT_0/inst/u_Counter/clk
-    SLICE_X1Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
-                         clock pessimism             -0.354     1.668    
-    SLICE_X1Y106         FDCE (Hold_fdce_C_D)         0.092     1.760    design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]
-  -------------------------------------------------------------------
-                         required time                         -1.760    
-                         arrival time                           2.372    
-  -------------------------------------------------------------------
-                         slack                                  0.612    
-
 
 
 
@@ -1022,7 +1022,7 @@ Period(ns):         10.000
 Sources:            { clk }
 
 Check Type        Corner  Lib Pin  Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
-Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
 Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
 Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
 Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[2]/C
@@ -1030,8 +1030,8 @@ Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.00
 Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[4]/C
 Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X0Y105  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[5]/C
 Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X0Y105  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[6]/C
-Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
-Low Pulse Width   Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
+Low Pulse Width   Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
 Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
 Low Pulse Width   Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
 Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
@@ -1040,8 +1040,8 @@ Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.50
 Low Pulse Width   Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[2]/C
 Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
 Low Pulse Width   Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[3]/C
-High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
-High Pulse Width  Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
+High Pulse Width  Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X0Y106  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
 High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
 High Pulse Width  Fast    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[0]/C
 High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X1Y106  design_1_i/DAC_DUT_0/inst/u_Counter/Delay_out1_reg[1]/C
@@ -1101,13 +1101,13 @@ Slack:                    inf
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
-  Source:                 design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+  Source:                 design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            dac_d[7]
+  Destination:            dac_d[6]
                             (output port)
   Path Group:             (none)
   Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.533ns  (logic 4.000ns (72.290%)  route 1.533ns (27.710%))
+  Data Path Delay:        5.668ns  (logic 3.994ns (70.464%)  route 1.674ns (29.536%))
   Logic Levels:           1  (OBUF=1)
   Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
     Total System Jitter     (TSJ):    0.050ns
@@ -1122,13 +1122,13 @@ Slack:                    inf
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk_IBUF_inst/O
                          net (fo=8, routed)           3.127     4.609    design_1_i/DAC_DUT_0/inst/clk
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
   -------------------------------------------------------------------    -------------------
-    SLICE_X0Y106         FDCE (Prop_fdce_C_Q)         0.456     5.065 r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/Q
-                         net (fo=1, routed)           1.533     6.598    dac_d_OBUF[7]
-    G18                  OBUF (Prop_obuf_I_O)         3.544    10.142 r  dac_d_OBUF[7]_inst/O
-                         net (fo=0)                   0.000    10.142    dac_d[7]
-    G18                                                               r  dac_d[7] (OUT)
+    SLICE_X0Y106         FDCE (Prop_fdce_C_Q)         0.456     5.065 r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/Q
+                         net (fo=1, routed)           1.674     6.739    dac_d_OBUF[6]
+    F18                  OBUF (Prop_obuf_I_O)         3.538    10.277 r  dac_d_OBUF[6]_inst/O
+                         net (fo=0)                   0.000    10.277    dac_d[6]
+    F18                                                               r  dac_d[6] (OUT)
   -------------------------------------------------------------------    -------------------
 
 
@@ -1138,13 +1138,13 @@ Slack:                    inf
 Min Delay Paths
 --------------------------------------------------------------------------------------
 Slack:                    inf
-  Source:                 design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+  Source:                 design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
                             (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            dac_d[7]
+  Destination:            dac_d[6]
                             (output port)
   Path Group:             (none)
   Path Type:              Min at Fast Process Corner
-  Data Path Delay:        1.671ns  (logic 1.385ns (82.882%)  route 0.286ns (17.118%))
+  Data Path Delay:        1.719ns  (logic 1.380ns (80.228%)  route 0.340ns (19.772%))
   Logic Levels:           1  (OBUF=1)
   Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
     Total System Jitter     (TSJ):    0.050ns
@@ -1159,13 +1159,13 @@ Slack:                    inf
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk_IBUF_inst/O
                          net (fo=8, routed)           1.372     1.622    design_1_i/DAC_DUT_0/inst/clk
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
   -------------------------------------------------------------------    -------------------
-    SLICE_X0Y106         FDCE (Prop_fdce_C_Q)         0.141     1.763 r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/Q
-                         net (fo=1, routed)           0.286     2.049    dac_d_OBUF[7]
-    G18                  OBUF (Prop_obuf_I_O)         1.244     3.293 r  dac_d_OBUF[7]_inst/O
-                         net (fo=0)                   0.000     3.293    dac_d[7]
-    G18                                                               r  dac_d[7] (OUT)
+    SLICE_X0Y106         FDCE (Prop_fdce_C_Q)         0.141     1.763 r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/Q
+                         net (fo=1, routed)           0.340     2.103    dac_d_OBUF[6]
+    F18                  OBUF (Prop_obuf_I_O)         1.239     3.341 r  dac_d_OBUF[6]_inst/O
+                         net (fo=0)                   0.000     3.341    dac_d[6]
+    F18                                                               r  dac_d[6] (OUT)
   -------------------------------------------------------------------    -------------------
 
 Slack:                    inf
@@ -1220,7 +1220,7 @@ Max Delay Paths
 Slack:                    inf
   Source:                 reset
                             (input port)
-  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CLR
+  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CLR
                             (recovery check against rising-edge clock MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             (none)
   Path Type:              Recovery (Max at Slow Process Corner)
@@ -1242,7 +1242,7 @@ Slack:                    inf
                          net (fo=0)                   0.000     0.000    reset
     N17                  IBUF (Prop_ibuf_I_O)         1.477     1.477 f  reset_IBUF_inst/O
                          net (fo=8, routed)           1.988     3.465    design_1_i/DAC_DUT_0/inst/reset
-    SLICE_X0Y106         FDCE                                         f  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CLR
+    SLICE_X0Y106         FDCE                                         f  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CLR
   -------------------------------------------------------------------    -------------------
 
                          (clock MWCLK rise edge)      0.000     0.000 r  
@@ -1250,7 +1250,7 @@ Slack:                    inf
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         1.411     1.411 r  clk_IBUF_inst/O
                          net (fo=8, routed)           2.676     4.088    design_1_i/DAC_DUT_0/inst/clk
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
 
 Slack:                    inf
   Source:                 reset
@@ -1716,7 +1716,7 @@ Slack:                    inf
 Slack:                    inf
   Source:                 reset
                             (input port)
-  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CLR
+  Destination:            design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CLR
                             (removal check against rising-edge clock MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             (none)
   Path Type:              Removal (Min at Fast Process Corner)
@@ -1733,7 +1733,7 @@ Slack:                    inf
                          net (fo=0)                   0.000     0.000    reset
     N17                  IBUF (Prop_ibuf_I_O)         0.244     0.244 f  reset_IBUF_inst/O
                          net (fo=8, routed)           0.815     1.060    design_1_i/DAC_DUT_0/inst/reset
-    SLICE_X0Y106         FDCE                                         f  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/CLR
+    SLICE_X0Y106         FDCE                                         f  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/CLR
   -------------------------------------------------------------------    -------------------
 
                          (clock MWCLK rise edge)      0.000     0.000 r  
@@ -1741,7 +1741,7 @@ Slack:                    inf
                          net (fo=0)                   0.000     0.000    clk
     E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk_IBUF_inst/O
                          net (fo=8, routed)           1.584     2.022    design_1_i/DAC_DUT_0/inst/clk
-    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[7]/C
+    SLICE_X0Y106         FDCE                                         r  design_1_i/DAC_DUT_0/inst/Delay_One_Step_out1_reg[6]/C
 
 
 

@@ -54,7 +54,7 @@
 #include "systemc.h"
 class design_1_xlconstant_0_2 : public sc_module {
   public:
-xlconstant_v1_1_9<8,128> mod;
+xlconstant_v1_1_9<8,64> mod;
   sc_out< sc_bv<8> > dout;
 design_1_xlconstant_0_2 (sc_core::sc_module_name name);
   };

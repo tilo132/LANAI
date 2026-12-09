@@ -3,8 +3,8 @@
 # SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Tue Dec  8 15:35:34 2026
-# Process ID: 35080
+# Start of session at: Wed Dec  9 11:06:09 2026
+# Process ID: 14676
 # Current directory: C:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/ADC_DUT_vivado.runs/impl_1
 # Command line: vivado.exe -log design_2_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_2_wrapper.tcl -notrace
 # Log file: C:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/ADC_DUT_vivado.runs/impl_1/design_2_wrapper.vdi
@@ -17,8 +17,8 @@
 # CPU Physical cores:4
 # CPU Logical cores :8
 # Host memory       :16040 MB
-# Swap memory       :31061 MB
-# Total Virtual     :47101 MB
-# Available Virtual :9505 MB
+# Swap memory       :18036 MB
+# Total Virtual     :34076 MB
+# Available Virtual :6870 MB
 #-----------------------------------------------------------
 source design_2_wrapper.tcl -notrace

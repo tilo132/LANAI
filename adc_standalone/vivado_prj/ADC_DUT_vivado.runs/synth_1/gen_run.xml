@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xa7a100tcsg324-1I" LaunchTime="1796739730" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/design_2_wrapper.dcp">
+<GenRun Id="synth_1" LaunchPart="xa7a100tcsg324-1I" LaunchTime="1796809923" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/design_2_wrapper.dcp">
   <File Type="PA-TCL" Name="design_2_wrapper.tcl"/>
   <File Type="RDS-PROPCONSTRS" Name="design_2_wrapper_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="design_2_wrapper_reports.tcl"/>
@@ -123,9 +123,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
     <Step Id="synth_design"/>
   </Strategy>
 </GenRun>

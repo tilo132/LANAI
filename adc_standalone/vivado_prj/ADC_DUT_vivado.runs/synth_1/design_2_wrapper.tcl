@@ -56,11 +56,7 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param chipscope.maxJobs 2
-set_param checkpoint.writeSynthRtdsInDcp 1
-set_param synth.incrementalSynthesisCache C:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/.Xil/Vivado-5916-LAPTOP-0VFGD6EG/incrSyn
-set_msg_config -id {Synth 8-256} -limit 10000
-set_msg_config -id {Synth 8-638} -limit 10000
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xa7a100tcsg324-1I
 
@@ -76,7 +72,7 @@ set_property ip_output_repo c:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/viva
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog -library xil_defaultlib c:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/ADC_DUT_vivado.gen/sim_1/bd/design_2/hdl/design_2_wrapper.v
+read_verilog -library xil_defaultlib C:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/ADC_DUT_vivado.gen/sim_1/bd/design_2/hdl/design_2_wrapper.v
 read_vhdl -library xil_defaultlib {
   C:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/ADC_DUT_vivado.srcs/sources_1/imports/Display7seg/HDL_DUT_7segment_pkg.vhd
   C:/Studium/3_LANAI/trabajo/LANAI/adc_standalone/vivado_prj/ADC_DUT_vivado.srcs/sources_1/imports/Display7seg/HDL_DUT_7segment_tc.vhd

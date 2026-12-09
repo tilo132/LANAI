@@ -61,7 +61,7 @@ output wire [7 : 0] dout;
 
   xlconstant_v1_1_9_xlconstant #(
     .CONST_WIDTH(8),
-    .CONST_VAL(8'H80)
+    .CONST_VAL(8'H40)
   ) inst (
     .dout(dout)
   );

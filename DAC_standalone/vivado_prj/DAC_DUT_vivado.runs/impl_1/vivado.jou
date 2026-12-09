@@ -3,8 +3,8 @@
 # SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Tue Dec  8 15:28:51 2026
-# Process ID: 37656
+# Start of session at: Wed Dec  9 10:16:05 2026
+# Process ID: 25252
 # Current directory: C:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.runs/impl_1
 # Command line: vivado.exe -log design_1_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
 # Log file: C:/Studium/3_LANAI/trabajo/LANAI/DAC_standalone/vivado_prj/DAC_DUT_vivado.runs/impl_1/design_1_wrapper.vdi
@@ -17,8 +17,8 @@
 # CPU Physical cores:4
 # CPU Logical cores :8
 # Host memory       :16040 MB
-# Swap memory       :27053 MB
-# Total Virtual     :43093 MB
-# Available Virtual :1924 MB
+# Swap memory       :13421 MB
+# Total Virtual     :29461 MB
+# Available Virtual :6712 MB
 #-----------------------------------------------------------
 source design_1_wrapper.tcl -notrace

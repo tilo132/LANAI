@@ -917,3 +917,46 @@ dismissDialog("Open Implemented Design"); // bj (Open Implemented Design Progres
 // WARNING: HEventQueue.dispatchEvent() is taking  1177 ms.
 // HMemoryUtils.trashcanNow. Engine heap size: 1,634 MB. GUI used memory: 174 MB. Current time: 12/8/26, 3:36:26 PM CET
 // [GUI Memory]: 252 MB (+29837kb) [00:31:34]
+// HMemoryUtils.trashcanNow. Engine heap size: 1,634 MB. GUI used memory: 174 MB. Current time: 12/8/26, 4:06:29 PM CET
+// HMemoryUtils.trashcanNow. Engine heap size: 1,634 MB. GUI used memory: 158 MB. Current time: 12/8/26, 9:56:29 PM CET
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 2375 ms to process. Increasing delay to 3000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 37692 ms. Increasing delay to 8000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 5970 ms. Increasing delay to 9000 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 63344 ms. Increasing delay to 190032 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 5010 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 3672 ms to process. Increasing delay to 4000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 7301 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 48 ms. Decreasing delay to 2048 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1151 ms. Increasing delay to 3453 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 9082 ms. Increasing delay to 27246 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 48 ms. Decreasing delay to 2048 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 3985 ms. Increasing delay to 11955 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 273 ms. Decreasing delay to 2273 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1847 ms. Increasing delay to 5541 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 6512 ms. Increasing delay to 19536 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 12814 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 70 ms. Decreasing delay to 2070 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1729 ms. Increasing delay to 5187 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 5476 ms. Increasing delay to 16428 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 134 ms. Decreasing delay to 2134 ms.
+// WARNING: updateGUI() is taking  1072 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1101 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1201 ms. Increasing delay to 3603 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,634 MB. GUI used memory: 154 MB. Current time: 12/8/26, 10:26:31 PM CET
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 6130 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 5585 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 6787 ms. Increasing delay to 20361 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 309 ms. Decreasing delay to 2309 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 18179 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 3122 ms. Increasing delay to 9366 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1075 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,634 MB. GUI used memory: 154 MB. Current time: 12/8/26, 10:56:36 PM CET
+// WARNING: HEventQueue.dispatchEvent() is taking  35987918 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1422 ms.
+// WARNING: HTimer (a Update Status Timer) is taking 1390ms to process. Increasing delay to 3000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2590 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1541 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,634 MB. GUI used memory: 153 MB. Current time: 12/9/26, 9:23:20 AM CET
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 17060 ms. Increasing delay to 10000 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 64127 ms. Increasing delay to 192381 ms.
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 606 ms to process. Increasing delay to 2000 ms.
