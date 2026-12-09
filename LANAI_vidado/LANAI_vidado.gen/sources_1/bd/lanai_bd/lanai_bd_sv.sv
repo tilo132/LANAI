@@ -66,7 +66,11 @@ module lanai_bd_sv (
   (* X_INTERFACE_IGNORE = "true" *)
   output wire [7:0] dac_d,
   (* X_INTERFACE_IGNORE = "true" *)
-  output wire dac_wr
+  output wire dac_wr,
+  (* X_INTERFACE_IGNORE = "true" *)
+  output wire [3:0] anodes,
+  (* X_INTERFACE_IGNORE = "true" *)
+  output wire [6:0] catodes
 );
 
   lanai_bd inst (
@@ -76,7 +80,9 @@ module lanai_bd_sv (
     .adc_cs(adc_cs),
     .adc_sclk(adc_sclk),
     .dac_d(dac_d),
-    .dac_wr(dac_wr)
+    .dac_wr(dac_wr),
+    .anodes(anodes),
+    .catodes(catodes)
   );
 
 endmodule

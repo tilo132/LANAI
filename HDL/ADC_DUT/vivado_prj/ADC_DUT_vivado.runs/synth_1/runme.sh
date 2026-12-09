@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/UDC/Master/LANAI/LANAI/hdl_prj/vivado_prj/ADC_DUT_vivado.runs/synth_1'
+HD_PWD='C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/vivado_prj/ADC_DUT_vivado.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

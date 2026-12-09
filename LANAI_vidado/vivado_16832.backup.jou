@@ -1,0 +1,81 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  2 12:05:28 2026
+# Process ID         : 16832
+# Current directory  : C:/UDC/Master/LANAI/LANAI/LANAI_vidado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent18036 C:\UDC\Master\LANAI\LANAI\LANAI_vidado\LANAI_vidado.xpr
+# Log file           : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/vivado.log
+# Journal file       : C:/UDC/Master/LANAI/LANAI/LANAI_vidado\vivado.jou
+# Running On         : IDEAPAD-5i
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16890 MB
+# Swap memory        : 1073 MB
+# Total Virtual      : 17964 MB
+# Available Virtual  : 12374 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.srcs/sources_1/bd/lanai_bd/lanai_bd.bd}
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/impl_1/lanai_bd_wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+open_bd_design {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.srcs/sources_1/bd/lanai_bd/lanai_bd.bd}
+delete_bd_objs [get_bd_nets ADC_DUT_0_val]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_1
+endgroup
+set_property location {2 305 385} [get_bd_cells xlconstant_1]
+connect_bd_net [get_bd_pins xlconstant_1/dout] [get_bd_pins LOGIC_DUT_0/val]
+startgroup
+set_property -dict [list \
+  CONFIG.CONST_VAL {3000} \
+  CONFIG.CONST_WIDTH {12} \
+] [get_bd_cells xlconstant_1]
+endgroup
+save_bd_design
+reset_run synth_1
+reset_run impl_1
+launch_runs impl_1 -jobs 6
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/impl_1/lanai_bd_wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+open_bd_design {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.srcs/sources_1/bd/lanai_bd/lanai_bd.bd}
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/impl_1/lanai_bd_wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/impl_1/lanai_bd_wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/impl_1/lanai_bd_wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/impl_1/lanai_bd_wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]

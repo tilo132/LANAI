@@ -1,0 +1,1105 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Dec  9 13:30:17 2026
+| Host         : IDEAPAD-5i running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 3 -nworst 3 -name timing_post_map -file timing_post_map.rpt
+| Design       : logic
+| Device       : xa7a100t-csg324
+| Speed File   : -1I  PRODUCTION 1.16 2018-06-13
+| Design State : Synthesized
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (3)
+6. checking no_output_delay (16)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (3)
+------------------------------
+ There are 3 input ports with no input delay specified. (HIGH)
+
+Enable
+clk_enable
+reset
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (16)
+--------------------------------
+ There are 16 ports with no output delay specified. (HIGH)
+
+count[0]
+count[1]
+count[2]
+count[3]
+count[4]
+count[5]
+count[6]
+count[7]
+out_rsvd[0]
+out_rsvd[1]
+out_rsvd[2]
+out_rsvd[3]
+out_rsvd[4]
+out_rsvd[5]
+out_rsvd[6]
+out_rsvd[7]
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      7.185        0.000                      0                   48        0.267        0.000                      0                   48        4.500        0.000                       0                    39  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+MWCLK  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+MWCLK               7.185        0.000                      0                   48        0.267        0.000                      0                   48        4.500        0.000                       0                    39  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+(none)        MWCLK                       
+(none)                      MWCLK         
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  MWCLK
+  To Clock:  MWCLK
+
+Setup :            0  Failing Endpoints,  Worst Slack        7.185ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.267ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.500ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             7.185ns  (required time - arrival time)
+  Source:                 u_Configuration/Delay_out1_reg[11]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_Configuration/Delay_out1_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MWCLK rise@10.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        2.840ns  (logic 1.980ns (69.718%)  route 0.860ns (30.282%))
+  Logic Levels:           6  (CARRY4=6)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.973     0.973    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.518     1.491 r  u_Configuration/Delay_out1_reg[11]/Q
+                         net (fo=1, unplaced)         0.860     2.351    u_Configuration/Delay_out1_reg_n_0_[11]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.657     3.008 r  u_Configuration/Delay_out1_reg[10]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.008    u_Configuration/Delay_out1_reg[10]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.125 r  u_Configuration/Delay_out1_reg[14]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.125    u_Configuration/Delay_out1_reg[14]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.242 r  u_Configuration/Delay_out1_reg[18]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.242    u_Configuration/Delay_out1_reg[18]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.359 r  u_Configuration/Delay_out1_reg[22]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.359    u_Configuration/Delay_out1_reg[22]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.476 r  u_Configuration/Delay_out1_reg[26]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.476    u_Configuration/Delay_out1_reg[26]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     3.813 r  u_Configuration/Delay_out1_reg[30]_i_1/O[1]
+                         net (fo=1, unplaced)         0.000     3.813    u_Configuration/Delay_out1_reg[30]_i_1_n_6
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)     10.000    10.000 r  <hidden>
+                                                      0.000    10.000 r  clk
+                         net (fo=38, unset)           0.924    10.924    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[31]/C
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDCE (Setup_fdce_C_D)        0.109    10.998    u_Configuration/Delay_out1_reg[31]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                          -3.813    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  7.185    <hidden>
+
+Slack (MET) :             7.185ns  (required time - arrival time)
+  Source:                 u_Configuration/Delay_out1_reg[11]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_Configuration/Delay_out1_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MWCLK rise@10.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        2.840ns  (logic 1.980ns (69.718%)  route 0.860ns (30.282%))
+  Logic Levels:           6  (CARRY4=6)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.973     0.973    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.518     1.491 f  u_Configuration/Delay_out1_reg[11]/Q
+                         net (fo=1, unplaced)         0.860     2.351    u_Configuration/Delay_out1_reg_n_0_[11]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.657     3.008 r  u_Configuration/Delay_out1_reg[10]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.008    u_Configuration/Delay_out1_reg[10]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.125 r  u_Configuration/Delay_out1_reg[14]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.125    u_Configuration/Delay_out1_reg[14]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.242 r  u_Configuration/Delay_out1_reg[18]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.242    u_Configuration/Delay_out1_reg[18]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.359 r  u_Configuration/Delay_out1_reg[22]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.359    u_Configuration/Delay_out1_reg[22]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.476 r  u_Configuration/Delay_out1_reg[26]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.476    u_Configuration/Delay_out1_reg[26]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     3.813 r  u_Configuration/Delay_out1_reg[30]_i_1/O[1]
+                         net (fo=1, unplaced)         0.000     3.813    u_Configuration/Delay_out1_reg[30]_i_1_n_6
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)     10.000    10.000 r  <hidden>
+                                                      0.000    10.000 r  clk
+                         net (fo=38, unset)           0.924    10.924    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[31]/C
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDCE (Setup_fdce_C_D)        0.109    10.998    u_Configuration/Delay_out1_reg[31]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                          -3.813    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  7.185    <hidden>
+
+Slack (MET) :             7.185ns  (required time - arrival time)
+  Source:                 u_Configuration/Delay_out1_reg[11]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_Configuration/Delay_out1_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MWCLK rise@10.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        2.840ns  (logic 1.980ns (69.718%)  route 0.860ns (30.282%))
+  Logic Levels:           6  (CARRY4=6)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.973     0.973    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.518     1.491 r  u_Configuration/Delay_out1_reg[11]/Q
+                         net (fo=1, unplaced)         0.860     2.351    u_Configuration/Delay_out1_reg_n_0_[11]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.657     3.008 f  u_Configuration/Delay_out1_reg[10]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.008    u_Configuration/Delay_out1_reg[10]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.125 r  u_Configuration/Delay_out1_reg[14]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.125    u_Configuration/Delay_out1_reg[14]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.242 r  u_Configuration/Delay_out1_reg[18]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.242    u_Configuration/Delay_out1_reg[18]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.359 r  u_Configuration/Delay_out1_reg[22]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.359    u_Configuration/Delay_out1_reg[22]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.476 r  u_Configuration/Delay_out1_reg[26]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.476    u_Configuration/Delay_out1_reg[26]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     3.813 r  u_Configuration/Delay_out1_reg[30]_i_1/O[1]
+                         net (fo=1, unplaced)         0.000     3.813    u_Configuration/Delay_out1_reg[30]_i_1_n_6
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)     10.000    10.000 r  <hidden>
+                                                      0.000    10.000 r  clk
+                         net (fo=38, unset)           0.924    10.924    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[31]/C
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDCE (Setup_fdce_C_D)        0.109    10.998    u_Configuration/Delay_out1_reg[31]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                          -3.813    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  7.185    <hidden>
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.267ns  (arrival time - required time)
+  Source:                 u_Configuration/Delay_out1_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_Configuration/Delay_out1_reg[4]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        0.423ns  (logic 0.274ns (64.807%)  route 0.149ns (35.193%))
+  Logic Levels:           2  (CARRY4=1 LUT1=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.410     0.410    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.164     0.574 f  u_Configuration/Delay_out1_reg[4]/Q
+                         net (fo=1, unplaced)         0.149     0.723    u_Configuration/Delay_out1_reg_n_0_[4]
+                         LUT1 (Prop_lut1_I0_O)        0.045     0.768 r  u_Configuration/Delay_out1[2]_i_4/O
+                         net (fo=1, unplaced)         0.000     0.768    u_Configuration/Delay_out1[2]_i_4_n_0
+                         CARRY4 (Prop_carry4_S[2]_O[2])
+                                                      0.065     0.833 r  u_Configuration/Delay_out1_reg[2]_i_2/O[2]
+                         net (fo=1, unplaced)         0.000     0.833    u_Configuration/Delay_out1_reg[2]_i_2_n_5
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.432     0.432    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/C
+                         clock pessimism              0.000     0.432    <hidden>
+                         FDCE (Hold_fdce_C_D)         0.134     0.566    u_Configuration/Delay_out1_reg[4]
+  -------------------------------------------------------------------
+                         required time                         -0.566    <hidden>
+                         arrival time                           0.833    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.267    <hidden>
+
+Slack (MET) :             0.267ns  (arrival time - required time)
+  Source:                 u_Configuration/Delay_out1_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_Configuration/Delay_out1_reg[4]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        0.423ns  (logic 0.274ns (64.807%)  route 0.149ns (35.193%))
+  Logic Levels:           2  (CARRY4=1 LUT1=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.410     0.410    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.164     0.574 r  u_Configuration/Delay_out1_reg[4]/Q
+                         net (fo=1, unplaced)         0.149     0.723    u_Configuration/Delay_out1_reg_n_0_[4]
+                         LUT1 (Prop_lut1_I0_O)        0.045     0.768 f  u_Configuration/Delay_out1[2]_i_4/O
+                         net (fo=1, unplaced)         0.000     0.768    u_Configuration/Delay_out1[2]_i_4_n_0
+                         CARRY4 (Prop_carry4_S[2]_O[2])
+                                                      0.065     0.833 r  u_Configuration/Delay_out1_reg[2]_i_2/O[2]
+                         net (fo=1, unplaced)         0.000     0.833    u_Configuration/Delay_out1_reg[2]_i_2_n_5
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.432     0.432    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/C
+                         clock pessimism              0.000     0.432    <hidden>
+                         FDCE (Hold_fdce_C_D)         0.134     0.566    u_Configuration/Delay_out1_reg[4]
+  -------------------------------------------------------------------
+                         required time                         -0.566    <hidden>
+                         arrival time                           0.833    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.267    <hidden>
+
+Slack (MET) :             0.267ns  (arrival time - required time)
+  Source:                 u_Configuration/Delay_out1_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_Configuration/Delay_out1_reg[4]/D
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             MWCLK
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (MWCLK rise@0.000ns - MWCLK rise@0.000ns)
+  Data Path Delay:        0.423ns  (logic 0.274ns (64.807%)  route 0.149ns (35.193%))
+  Logic Levels:           2  (CARRY4=1 LUT1=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.410     0.410    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.164     0.574 f  u_Configuration/Delay_out1_reg[4]/Q
+                         net (fo=1, unplaced)         0.149     0.723    u_Configuration/Delay_out1_reg_n_0_[4]
+                         LUT1 (Prop_lut1_I0_O)        0.045     0.768 r  u_Configuration/Delay_out1[2]_i_4/O
+                         net (fo=1, unplaced)         0.000     0.768    u_Configuration/Delay_out1[2]_i_4_n_0
+                         CARRY4 (Prop_carry4_S[2]_O[2])
+                                                      0.065     0.833 f  u_Configuration/Delay_out1_reg[2]_i_2/O[2]
+                         net (fo=1, unplaced)         0.000     0.833    u_Configuration/Delay_out1_reg[2]_i_2_n_5
+                         FDCE                                         f  u_Configuration/Delay_out1_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.432     0.432    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[4]/C
+                         clock pessimism              0.000     0.432    <hidden>
+                         FDCE (Hold_fdce_C_D)         0.134     0.566    u_Configuration/Delay_out1_reg[4]
+  -------------------------------------------------------------------
+                         required time                         -0.566    <hidden>
+                         arrival time                           0.833    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.267    <hidden>
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         MWCLK
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     RAMB18E1/CLKARDCLK  n/a            2.576         10.000      7.424                Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+Min Period        n/a     FDCE/C              n/a            1.000         10.000      9.000                Bit_Slice1_out1_1_reg[0]/C
+Min Period        n/a     FDCE/C              n/a            1.000         10.000      9.000                Bit_Slice1_out1_1_reg[1]/C
+Low Pulse Width   Slow    FDCE/C              n/a            0.500         5.000       4.500                Bit_Slice1_out1_1_reg[0]/C
+Low Pulse Width   Fast    FDCE/C              n/a            0.500         5.000       4.500                Bit_Slice1_out1_1_reg[0]/C
+Low Pulse Width   Slow    FDCE/C              n/a            0.500         5.000       4.500                Bit_Slice1_out1_1_reg[1]/C
+High Pulse Width  Slow    FDCE/C              n/a            0.500         5.000       4.500                Bit_Slice1_out1_1_reg[0]/C
+High Pulse Width  Fast    FDCE/C              n/a            0.500         5.000       4.500                Bit_Slice1_out1_1_reg[0]/C
+High Pulse Width  Slow    FDCE/C              n/a            0.500         5.000       4.500                Bit_Slice1_out1_1_reg[1]/C
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay             1 Endpoint
+Min Delay             1 Endpoint
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            ce_out
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        0.973ns  (logic 0.000ns (0.000%)  route 0.973ns (100.000%))
+  Logic Levels:           0  
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.973     0.973    clk_enable
+                                                                      r  ce_out
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            ce_out
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        0.973ns  (logic 0.000ns (0.000%)  route 0.973ns (100.000%))
+  Logic Levels:           0  
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  clk_enable
+                         net (fo=9, unset)            0.973     0.973    clk_enable
+                                                                      f  ce_out
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            ce_out
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Fast Process Corner
+  Data Path Delay:        0.432ns  (logic 0.000ns (0.000%)  route 0.432ns (100.000%))
+  Logic Levels:           0  
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.432     0.432    clk_enable
+                                                                      r  ce_out
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            ce_out
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.410     0.410    clk_enable
+                                                                      r  ce_out
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            ce_out
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  clk_enable
+                         net (fo=9, unset)            0.410     0.410    clk_enable
+                                                                      f  ce_out
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            ce_out
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Slow Process Corner
+  Data Path Delay:        0.924ns  (logic 0.000ns (0.000%)  route 0.924ns (100.000%))
+  Logic Levels:           0  
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.924     0.924    clk_enable
+                                                                      r  ce_out
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  MWCLK
+  To Clock:  
+
+Max Delay            16 Endpoints
+Min Delay            16 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            out_rsvd[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.427ns  (logic 2.454ns (71.608%)  route 0.973ns (28.392%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.973     0.973    clk
+                         RAMB18E1                                     r  Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[0])
+                                                      2.454     3.427 r  Direct_Lookup_Table_n_D_1_out1_1_reg/DOADO[0]
+                         net (fo=0)                   0.973     4.400    out_rsvd[0]
+                                                                      r  out_rsvd[0]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            out_rsvd[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.427ns  (logic 2.454ns (71.608%)  route 0.973ns (28.392%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.973     0.973    clk
+                         RAMB18E1                                     r  Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[0])
+                                                      2.454     3.427 f  Direct_Lookup_Table_n_D_1_out1_1_reg/DOADO[0]
+                         net (fo=0)                   0.973     4.400    out_rsvd[0]
+                                                                      f  out_rsvd[0]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            out_rsvd[1]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.427ns  (logic 2.454ns (71.608%)  route 0.973ns (28.392%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.973     0.973    clk
+                         RAMB18E1                                     r  Direct_Lookup_Table_n_D_1_out1_1_reg/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[1])
+                                                      2.454     3.427 r  Direct_Lookup_Table_n_D_1_out1_1_reg/DOADO[1]
+                         net (fo=0)                   0.973     4.400    out_rsvd[1]
+                                                                      r  out_rsvd[1]
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 Bit_Slice1_out1_1_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            count[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.557ns  (logic 0.147ns (26.385%)  route 0.410ns (73.615%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.410     0.410    clk
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.147     0.557 r  Bit_Slice1_out1_1_reg[0]/Q
+                         net (fo=0)                   0.410     0.967    count[0]
+                                                                      r  count[0]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 Bit_Slice1_out1_1_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            count[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.557ns  (logic 0.147ns (26.385%)  route 0.410ns (73.615%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.410     0.410    clk
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.147     0.557 f  Bit_Slice1_out1_1_reg[0]/Q
+                         net (fo=0)                   0.410     0.967    count[0]
+                                                                      f  count[0]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 Bit_Slice1_out1_1_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            count[1]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.557ns  (logic 0.147ns (26.385%)  route 0.410ns (73.615%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.410     0.410    clk
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.147     0.557 r  Bit_Slice1_out1_1_reg[1]/Q
+                         net (fo=0)                   0.410     0.967    count[1]
+                                                                      r  count[1]
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  MWCLK
+
+Max Delay            77 Endpoints
+Min Delay            77 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            u_Configuration/Delay_out1_reg[10]/CE
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.640ns  (logic 0.124ns (7.561%)  route 1.516ns (92.439%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.973     0.973    u_Configuration/clk_enable
+                         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  u_Configuration/Delay_out1[2]_i_1/O
+                         net (fo=30, unplaced)        0.543     1.640    u_Configuration/Delay_out1[0]
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[10]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.924     0.924    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[10]/C
+
+Slack:                    inf
+  Source:                 Enable
+                            (input port)
+  Destination:            u_Configuration/Delay_out1_reg[10]/CE
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.640ns  (logic 0.124ns (7.561%)  route 1.516ns (92.439%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  Enable
+                         net (fo=0)                   0.973     0.973    u_Configuration/Enable
+                         LUT2 (Prop_lut2_I1_O)        0.124     1.097 r  u_Configuration/Delay_out1[2]_i_1/O
+                         net (fo=30, unplaced)        0.543     1.640    u_Configuration/Delay_out1[0]
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[10]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.924     0.924    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[10]/C
+
+Slack:                    inf
+  Source:                 Enable
+                            (input port)
+  Destination:            u_Configuration/Delay_out1_reg[10]/CE
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.640ns  (logic 0.124ns (7.561%)  route 1.516ns (92.439%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  Enable
+                         net (fo=0)                   0.973     0.973    u_Configuration/Enable
+                         LUT2 (Prop_lut2_I1_O)        0.124     1.097 r  u_Configuration/Delay_out1[2]_i_1/O
+                         net (fo=30, unplaced)        0.543     1.640    u_Configuration/Delay_out1[0]
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[10]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.924     0.924    u_Configuration/clk
+                         FDCE                                         r  u_Configuration/Delay_out1_reg[10]/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            Bit_Slice1_out1_1_reg[0]/CE
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.410     0.410    clk_enable
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.432     0.432    clk
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/C
+
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            Bit_Slice1_out1_1_reg[0]/CE
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  clk_enable
+                         net (fo=9, unset)            0.410     0.410    clk_enable
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.432     0.432    clk
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/C
+
+Slack:                    inf
+  Source:                 clk_enable
+                            (input port)
+  Destination:            Bit_Slice1_out1_1_reg[0]/CE
+                            (rising edge-triggered cell FDCE clocked by MWCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  clk_enable
+                         net (fo=9, unset)            0.410     0.410    clk_enable
+                         FDCE                                         f  Bit_Slice1_out1_1_reg[0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock MWCLK rise edge)      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=38, unset)           0.432     0.432    clk
+                         FDCE                                         r  Bit_Slice1_out1_1_reg[0]/C
+
+
+
+
+

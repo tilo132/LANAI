@@ -2,7 +2,7 @@
 // Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-// Date        : Tue Dec  1 12:26:46 2026
+// Date        : Wed Dec  9 13:34:38 2026
 // Host        : IDEAPAD-5i running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode synth_stub
 //               c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_ADC_DUT_0_0/lanai_bd_ADC_DUT_0_0_stub.v

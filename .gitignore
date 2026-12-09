@@ -1,0 +1,16 @@
+*.logfile 
+*.log 
+*.jou 
+*.debug 
+*.str 
+*.zip 
+.Xil/ 
+*.runs/ 
+*.cache/ 
+*.hw/ 
+*.ip_user_files/ 
+*.sim/ 
+*.autosave 
+*.asv 
+*.r202* 
+slprj/

@@ -1,0 +1,3 @@
+ --> LOGIC_DUT2_pkg
+full_system/LOGIC_DUT2/Configuration2 --> Configuration2
+full_system/LOGIC_DUT2 --> LOGIC_DUT2

@@ -12,12 +12,12 @@ save("frequency.mat","frequency");
 %tuning word
 % 32 bit counter, frequency determines how much counter is increased
 F_clk=100e6;
-Cnt_Bits=32;
+Cnt_Bits=16;
 
-tuningWord = round(frequency * 2^Cnt_Bits / F_clk);
+tuningWord_16 = round(frequency * 2^Cnt_Bits / F_clk);
 
-tuningWord = uint32(tuningWord);
-save("tuningWord.mat", "tuningWord");
+tuningWord_16 = uint16(tuningWord_16);
+save("tuningWord_16.mat", "tuningWord_16");
 
 %sin
 sin_Bits=10;

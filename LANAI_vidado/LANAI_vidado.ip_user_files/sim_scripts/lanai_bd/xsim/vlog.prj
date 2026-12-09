@@ -1,0 +1,14 @@
+verilog xil_defaultlib -i "../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../bd/lanai_bd/ip/lanai_bd_ADC_DUT_0_0/sim/lanai_bd_ADC_DUT_0_0.v" \
+"../../../bd/lanai_bd/ip/lanai_bd_DAC_DUT_0_0/sim/lanai_bd_DAC_DUT_0_0.v" \
+"../../../bd/lanai_bd/ip/lanai_bd_TIMER_DUT_0_0/sim/lanai_bd_TIMER_DUT_0_0.v" \
+"../../../bd/lanai_bd/ip/lanai_bd_xlconstant_0_0/sim/lanai_bd_xlconstant_0_0.v" \
+"../../../bd/lanai_bd/ip/lanai_bd_HDL_DUT_7segment_0_0/sim/lanai_bd_HDL_DUT_7segment_0_0.v" \
+"../../../bd/lanai_bd/sim/lanai_bd.v" \
+"../../../bd/lanai_bd/ip/lanai_bd_xlconstant_1_0/sim/lanai_bd_xlconstant_1_0.v" \
+"../../../bd/lanai_bd/ip/lanai_bd_LOGIC_DUT_0_2/sim/lanai_bd_LOGIC_DUT_0_2.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

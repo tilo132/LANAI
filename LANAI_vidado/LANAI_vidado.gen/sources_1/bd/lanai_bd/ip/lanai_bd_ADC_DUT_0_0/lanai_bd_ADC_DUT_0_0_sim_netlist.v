@@ -2,7 +2,7 @@
 // Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-// Date        : Tue Dec  1 12:26:46 2026
+// Date        : Wed Dec  9 13:34:38 2026
 // Host        : IDEAPAD-5i running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim
 //               c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_ADC_DUT_0_0/lanai_bd_ADC_DUT_0_0_sim_netlist.v
@@ -62,19 +62,19 @@ module lanai_bd_ADC_DUT_0_0_ADC_DUT
    (val,
     CS,
     SCLK,
+    trigger,
     clk,
     reset,
     clk_enable,
-    SDATA,
-    trigger);
+    SDATA);
   output [11:0]val;
   output CS;
   output SCLK;
+  input trigger;
   input clk;
   input reset;
   input clk_enable;
   input SDATA;
-  input trigger;
 
   wire CS;
   wire SCLK;
@@ -101,19 +101,19 @@ module lanai_bd_ADC_DUT_0_0_Chart
    (val,
     CS,
     SCLK,
+    trigger,
     clk,
     reset,
     clk_enable,
-    SDATA,
-    trigger);
+    SDATA);
   output [11:0]val;
   output CS;
   output SCLK;
+  input trigger;
   input clk;
   input reset;
   input clk_enable;
   input SDATA;
-  input trigger;
 
   wire CS;
   wire CS_reg;
@@ -124,6 +124,7 @@ module lanai_bd_ADC_DUT_0_0_Chart
   wire \FSM_sequential_is_Chart[2]_i_5_n_0 ;
   wire \FSM_sequential_is_Chart[2]_i_6_n_0 ;
   wire \FSM_sequential_is_Chart[2]_i_7_n_0 ;
+  wire \FSM_sequential_is_Chart[2]_i_8_n_0 ;
   wire [11:0]Output_data_reg;
   wire SCLK;
   wire SDATA;
@@ -132,21 +133,11 @@ module lanai_bd_ADC_DUT_0_0_Chart
   wire [0:0]is_Chart;
   wire [2:0]is_Chart__0;
   wire [0:0]number_of_flanks;
-  wire \number_of_flanks[0]_i_1_n_0 ;
-  wire \number_of_flanks[1]_i_1_n_0 ;
-  wire \number_of_flanks[2]_i_1_n_0 ;
-  wire \number_of_flanks[2]_i_2_n_0 ;
-  wire \number_of_flanks[3]_i_1_n_0 ;
   wire \number_of_flanks[3]_i_2_n_0 ;
-  wire \number_of_flanks[4]_i_1_n_0 ;
-  wire \number_of_flanks[4]_i_2_n_0 ;
-  wire \number_of_flanks[5]_i_1_n_0 ;
-  wire \number_of_flanks[5]_i_2_n_0 ;
-  wire \number_of_flanks[7]_i_2_n_0 ;
   wire \number_of_flanks[7]_i_3_n_0 ;
   wire \number_of_flanks[7]_i_4_n_0 ;
   wire \number_of_flanks[7]_i_5_n_0 ;
-  wire [6:6]number_of_flanks_next;
+  wire [7:0]number_of_flanks_next;
   wire \number_of_flanks_reg_n_0_[0] ;
   wire \number_of_flanks_reg_n_0_[1] ;
   wire \number_of_flanks_reg_n_0_[2] ;
@@ -156,22 +147,22 @@ module lanai_bd_ADC_DUT_0_0_Chart
   wire \number_of_flanks_reg_n_0_[6] ;
   wire \number_of_flanks_reg_n_0_[7] ;
   wire [11:0]output_tmp;
+  wire \output_tmp[11]_i_3_n_0 ;
   wire [0:0]output_tmp_0;
   wire [11:0]output_tmp_next;
   wire reset;
   wire [3:0]temporalCounter_i1;
-  wire \temporalCounter_i1[0]_i_2_n_0 ;
   wire \temporalCounter_i1[1]_i_2_n_0 ;
   wire trigger;
   wire [11:0]val;
 
-  (* SOFT_HLUTNM = "soft_lutpair16" *) 
+  (* SOFT_HLUTNM = "soft_lutpair17" *) 
   LUT4 #(
-    .INIT(16'hFAF3)) 
+    .INIT(16'hEECF)) 
     CS_INST_0
        (.I0(CS_reg),
-        .I1(is_Chart__0[0]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[0]),
         .I3(is_Chart__0[1]),
         .O(CS));
   FDCE CS_reg_reg
@@ -186,83 +177,88 @@ module lanai_bd_ADC_DUT_0_0_Chart
        (.I0(is_Chart__0[2]),
         .I1(is_Chart__0[0]),
         .O(\Chart_1_output.is_Chart_temp [0]));
-  LUT6 #(
-    .INIT(64'h0000FEFF0000FF00)) 
+  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  LUT4 #(
+    .INIT(16'h1130)) 
     \FSM_sequential_is_Chart[1]_i_1 
-       (.I0(\number_of_flanks_reg_n_0_[3] ),
-        .I1(\number_of_flanks_reg_n_0_[1] ),
-        .I2(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
-        .I3(is_Chart__0[0]),
-        .I4(is_Chart__0[2]),
-        .I5(is_Chart__0[1]),
+       (.I0(\FSM_sequential_is_Chart[2]_i_6_n_0 ),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[0]),
+        .I3(is_Chart__0[1]),
         .O(\Chart_1_output.is_Chart_temp [1]));
   LUT6 #(
-    .INIT(64'h00F1F1F100000000)) 
+    .INIT(64'h888A888800000000)) 
     \FSM_sequential_is_Chart[2]_i_1 
        (.I0(\FSM_sequential_is_Chart[2]_i_3_n_0 ),
         .I1(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
-        .I2(\FSM_sequential_is_Chart[2]_i_5_n_0 ),
-        .I3(\FSM_sequential_is_Chart[2]_i_6_n_0 ),
-        .I4(\FSM_sequential_is_Chart[2]_i_7_n_0 ),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[0]),
+        .I4(\FSM_sequential_is_Chart[2]_i_5_n_0 ),
         .I5(clk_enable),
         .O(is_Chart));
-  LUT6 #(
-    .INIT(64'h000000FF01000000)) 
-    \FSM_sequential_is_Chart[2]_i_2 
-       (.I0(\number_of_flanks_reg_n_0_[3] ),
-        .I1(\number_of_flanks_reg_n_0_[1] ),
-        .I2(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
-        .I3(is_Chart__0[1]),
-        .I4(is_Chart__0[0]),
-        .I5(is_Chart__0[2]),
-        .O(\Chart_1_output.is_Chart_temp [2]));
-  (* SOFT_HLUTNM = "soft_lutpair18" *) 
-  LUT3 #(
-    .INIT(8'hFB)) 
-    \FSM_sequential_is_Chart[2]_i_3 
-       (.I0(\number_of_flanks_reg_n_0_[1] ),
-        .I1(is_Chart__0[0]),
-        .I2(\number_of_flanks_reg_n_0_[3] ),
-        .O(\FSM_sequential_is_Chart[2]_i_3_n_0 ));
-  LUT6 #(
-    .INIT(64'hFFFFFFFFFFFFFDFF)) 
-    \FSM_sequential_is_Chart[2]_i_4 
-       (.I0(\number_of_flanks_reg_n_0_[5] ),
-        .I1(\number_of_flanks_reg_n_0_[4] ),
-        .I2(\number_of_flanks_reg_n_0_[7] ),
-        .I3(\number_of_flanks_reg_n_0_[0] ),
-        .I4(\number_of_flanks_reg_n_0_[2] ),
-        .I5(\number_of_flanks_reg_n_0_[6] ),
-        .O(\FSM_sequential_is_Chart[2]_i_4_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT5 #(
-    .INIT(32'hFFFFFFFD)) 
-    \FSM_sequential_is_Chart[2]_i_5 
-       (.I0(is_Chart__0[1]),
-        .I1(is_Chart__0[2]),
-        .I2(temporalCounter_i1[3]),
-        .I3(temporalCounter_i1[1]),
-        .I4(temporalCounter_i1[2]),
-        .O(\FSM_sequential_is_Chart[2]_i_5_n_0 ));
-  LUT6 #(
-    .INIT(64'hFFFFFFFFFFFF1555)) 
-    \FSM_sequential_is_Chart[2]_i_6 
-       (.I0(temporalCounter_i1[3]),
-        .I1(temporalCounter_i1[0]),
-        .I2(temporalCounter_i1[1]),
-        .I3(temporalCounter_i1[2]),
-        .I4(is_Chart__0[0]),
-        .I5(is_Chart__0[1]),
-        .O(\FSM_sequential_is_Chart[2]_i_6_n_0 ));
   (* SOFT_HLUTNM = "soft_lutpair16" *) 
   LUT4 #(
-    .INIT(16'h0070)) 
-    \FSM_sequential_is_Chart[2]_i_7 
+    .INIT(16'h202C)) 
+    \FSM_sequential_is_Chart[2]_i_2 
+       (.I0(\FSM_sequential_is_Chart[2]_i_6_n_0 ),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[0]),
+        .O(\Chart_1_output.is_Chart_temp [2]));
+  LUT6 #(
+    .INIT(64'hFFFFFFFFEAAAFFFF)) 
+    \FSM_sequential_is_Chart[2]_i_3 
+       (.I0(\FSM_sequential_is_Chart[2]_i_7_n_0 ),
+        .I1(is_Chart__0[0]),
+        .I2(\FSM_sequential_is_Chart[2]_i_8_n_0 ),
+        .I3(\number_of_flanks[7]_i_5_n_0 ),
+        .I4(is_Chart__0[1]),
+        .I5(is_Chart__0[2]),
+        .O(\FSM_sequential_is_Chart[2]_i_3_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair16" *) 
+  LUT4 #(
+    .INIT(16'hF8FF)) 
+    \FSM_sequential_is_Chart[2]_i_4 
+       (.I0(trigger),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
+        .O(\FSM_sequential_is_Chart[2]_i_4_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair18" *) 
+  LUT4 #(
+    .INIT(16'hEAAA)) 
+    \FSM_sequential_is_Chart[2]_i_5 
+       (.I0(temporalCounter_i1[3]),
+        .I1(temporalCounter_i1[1]),
+        .I2(temporalCounter_i1[0]),
+        .I3(temporalCounter_i1[2]),
+        .O(\FSM_sequential_is_Chart[2]_i_5_n_0 ));
+  LUT6 #(
+    .INIT(64'h0000000800000000)) 
+    \FSM_sequential_is_Chart[2]_i_6 
        (.I0(is_Chart__0[0]),
-        .I1(trigger),
-        .I2(is_Chart__0[2]),
-        .I3(is_Chart__0[1]),
+        .I1(\number_of_flanks_reg_n_0_[4] ),
+        .I2(\number_of_flanks_reg_n_0_[7] ),
+        .I3(\number_of_flanks_reg_n_0_[6] ),
+        .I4(\number_of_flanks_reg_n_0_[5] ),
+        .I5(\number_of_flanks[7]_i_5_n_0 ),
+        .O(\FSM_sequential_is_Chart[2]_i_6_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair18" *) 
+  LUT3 #(
+    .INIT(8'hFE)) 
+    \FSM_sequential_is_Chart[2]_i_7 
+       (.I0(temporalCounter_i1[1]),
+        .I1(temporalCounter_i1[2]),
+        .I2(temporalCounter_i1[3]),
         .O(\FSM_sequential_is_Chart[2]_i_7_n_0 ));
+  LUT4 #(
+    .INIT(16'h0002)) 
+    \FSM_sequential_is_Chart[2]_i_8 
+       (.I0(\number_of_flanks_reg_n_0_[4] ),
+        .I1(\number_of_flanks_reg_n_0_[7] ),
+        .I2(\number_of_flanks_reg_n_0_[6] ),
+        .I3(\number_of_flanks_reg_n_0_[5] ),
+        .O(\FSM_sequential_is_Chart[2]_i_8_n_0 ));
   (* FSM_ENCODED_STATES = "in_clk_high:011,in_idle:101,in_reset:001,in_clk_low:010,in_end:100,iSTATE:000" *) 
   FDCE #(
     .INIT(1'b1)) 
@@ -362,314 +358,297 @@ module lanai_bd_ADC_DUT_0_0_Chart
         .CLR(reset),
         .D(val[9]),
         .Q(Output_data_reg[9]));
-  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
   LUT3 #(
-    .INIT(8'hFB)) 
+    .INIT(8'hEF)) 
     SCLK_INST_0
        (.I0(is_Chart__0[0]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
-        .O(SCLK));
-  LUT6 #(
-    .INIT(64'h0000200022222222)) 
-    \number_of_flanks[0]_i_1 
-       (.I0(is_Chart__0[1]),
         .I1(is_Chart__0[2]),
-        .I2(\number_of_flanks_reg_n_0_[7] ),
-        .I3(\number_of_flanks_reg_n_0_[6] ),
-        .I4(\number_of_flanks[7]_i_5_n_0 ),
-        .I5(\number_of_flanks_reg_n_0_[0] ),
-        .O(\number_of_flanks[0]_i_1_n_0 ));
-  LUT6 #(
-    .INIT(64'h1414141455141414)) 
+        .I2(is_Chart__0[1]),
+        .O(SCLK));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT4 #(
+    .INIT(16'h0444)) 
+    \number_of_flanks[0]_i_1 
+       (.I0(is_Chart__0[2]),
+        .I1(is_Chart__0[1]),
+        .I2(\number_of_flanks[3]_i_2_n_0 ),
+        .I3(\number_of_flanks_reg_n_0_[0] ),
+        .O(number_of_flanks_next[0]));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT5 #(
+    .INIT(32'h04404444)) 
     \number_of_flanks[1]_i_1 
-       (.I0(\number_of_flanks[7]_i_4_n_0 ),
-        .I1(\number_of_flanks_reg_n_0_[0] ),
-        .I2(\number_of_flanks_reg_n_0_[1] ),
-        .I3(\number_of_flanks_reg_n_0_[7] ),
-        .I4(\number_of_flanks_reg_n_0_[6] ),
-        .I5(\number_of_flanks[7]_i_5_n_0 ),
-        .O(\number_of_flanks[1]_i_1_n_0 ));
+       (.I0(is_Chart__0[2]),
+        .I1(is_Chart__0[1]),
+        .I2(\number_of_flanks_reg_n_0_[0] ),
+        .I3(\number_of_flanks_reg_n_0_[1] ),
+        .I4(\number_of_flanks[3]_i_2_n_0 ),
+        .O(number_of_flanks_next[1]));
   LUT6 #(
-    .INIT(64'h5555004000405555)) 
+    .INIT(64'h0440404044444444)) 
     \number_of_flanks[2]_i_1 
-       (.I0(\number_of_flanks[7]_i_4_n_0 ),
-        .I1(\number_of_flanks_reg_n_0_[7] ),
-        .I2(\number_of_flanks_reg_n_0_[6] ),
-        .I3(\number_of_flanks[7]_i_5_n_0 ),
-        .I4(\number_of_flanks_reg_n_0_[2] ),
-        .I5(\number_of_flanks[2]_i_2_n_0 ),
-        .O(\number_of_flanks[2]_i_1_n_0 ));
-  LUT2 #(
-    .INIT(4'h7)) 
-    \number_of_flanks[2]_i_2 
-       (.I0(\number_of_flanks_reg_n_0_[0] ),
-        .I1(\number_of_flanks_reg_n_0_[1] ),
-        .O(\number_of_flanks[2]_i_2_n_0 ));
+       (.I0(is_Chart__0[2]),
+        .I1(is_Chart__0[1]),
+        .I2(\number_of_flanks_reg_n_0_[2] ),
+        .I3(\number_of_flanks_reg_n_0_[1] ),
+        .I4(\number_of_flanks_reg_n_0_[0] ),
+        .I5(\number_of_flanks[3]_i_2_n_0 ),
+        .O(number_of_flanks_next[2]));
   LUT6 #(
-    .INIT(64'h1414141455141414)) 
+    .INIT(64'h28888888AAAAAAAA)) 
     \number_of_flanks[3]_i_1 
        (.I0(\number_of_flanks[7]_i_4_n_0 ),
         .I1(\number_of_flanks_reg_n_0_[3] ),
-        .I2(\number_of_flanks[3]_i_2_n_0 ),
-        .I3(\number_of_flanks_reg_n_0_[7] ),
-        .I4(\number_of_flanks_reg_n_0_[6] ),
-        .I5(\number_of_flanks[7]_i_5_n_0 ),
-        .O(\number_of_flanks[3]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair18" *) 
-  LUT3 #(
-    .INIT(8'h80)) 
-    \number_of_flanks[3]_i_2 
-       (.I0(\number_of_flanks_reg_n_0_[2] ),
-        .I1(\number_of_flanks_reg_n_0_[1] ),
-        .I2(\number_of_flanks_reg_n_0_[0] ),
-        .O(\number_of_flanks[3]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'h5414141414141414)) 
-    \number_of_flanks[4]_i_1 
-       (.I0(\number_of_flanks[7]_i_4_n_0 ),
-        .I1(\number_of_flanks_reg_n_0_[4] ),
-        .I2(\number_of_flanks[4]_i_2_n_0 ),
-        .I3(\number_of_flanks_reg_n_0_[7] ),
-        .I4(\number_of_flanks_reg_n_0_[6] ),
-        .I5(\number_of_flanks_reg_n_0_[5] ),
-        .O(\number_of_flanks[4]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair15" *) 
-  LUT4 #(
-    .INIT(16'h8000)) 
-    \number_of_flanks[4]_i_2 
-       (.I0(\number_of_flanks_reg_n_0_[3] ),
-        .I1(\number_of_flanks_reg_n_0_[0] ),
-        .I2(\number_of_flanks_reg_n_0_[1] ),
-        .I3(\number_of_flanks_reg_n_0_[2] ),
-        .O(\number_of_flanks[4]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'h2220022002200220)) 
-    \number_of_flanks[5]_i_1 
-       (.I0(is_Chart__0[1]),
-        .I1(is_Chart__0[2]),
-        .I2(\number_of_flanks_reg_n_0_[5] ),
-        .I3(\number_of_flanks[5]_i_2_n_0 ),
-        .I4(\number_of_flanks_reg_n_0_[7] ),
-        .I5(\number_of_flanks_reg_n_0_[6] ),
-        .O(\number_of_flanks[5]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair15" *) 
-  LUT5 #(
-    .INIT(32'h80000000)) 
-    \number_of_flanks[5]_i_2 
-       (.I0(\number_of_flanks_reg_n_0_[4] ),
-        .I1(\number_of_flanks_reg_n_0_[2] ),
-        .I2(\number_of_flanks_reg_n_0_[1] ),
-        .I3(\number_of_flanks_reg_n_0_[0] ),
-        .I4(\number_of_flanks_reg_n_0_[3] ),
-        .O(\number_of_flanks[5]_i_2_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
-  LUT5 #(
-    .INIT(32'h00E30000)) 
-    \number_of_flanks[6]_i_1 
-       (.I0(\number_of_flanks_reg_n_0_[7] ),
-        .I1(\number_of_flanks[7]_i_5_n_0 ),
-        .I2(\number_of_flanks_reg_n_0_[6] ),
-        .I3(is_Chart__0[2]),
-        .I4(is_Chart__0[1]),
-        .O(number_of_flanks_next));
-  LUT6 #(
-    .INIT(64'hAAAAAAAAAAAAAA8A)) 
-    \number_of_flanks[7]_i_1 
-       (.I0(\number_of_flanks[7]_i_3_n_0 ),
-        .I1(\number_of_flanks_reg_n_0_[3] ),
-        .I2(is_Chart__0[0]),
-        .I3(\number_of_flanks_reg_n_0_[1] ),
-        .I4(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
-        .I5(\number_of_flanks[7]_i_4_n_0 ),
-        .O(number_of_flanks));
-  (* SOFT_HLUTNM = "soft_lutpair0" *) 
-  LUT5 #(
-    .INIT(32'h20222020)) 
-    \number_of_flanks[7]_i_2 
-       (.I0(is_Chart__0[1]),
-        .I1(is_Chart__0[2]),
-        .I2(\number_of_flanks_reg_n_0_[7] ),
-        .I3(\number_of_flanks[7]_i_5_n_0 ),
-        .I4(\number_of_flanks_reg_n_0_[6] ),
-        .O(\number_of_flanks[7]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'hAAAAAAA80000AAAA)) 
-    \number_of_flanks[7]_i_3 
-       (.I0(clk_enable),
-        .I1(temporalCounter_i1[2]),
-        .I2(temporalCounter_i1[1]),
-        .I3(temporalCounter_i1[3]),
-        .I4(is_Chart__0[2]),
-        .I5(is_Chart__0[1]),
-        .O(\number_of_flanks[7]_i_3_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT2 #(
-    .INIT(4'hB)) 
-    \number_of_flanks[7]_i_4 
-       (.I0(is_Chart__0[2]),
-        .I1(is_Chart__0[1]),
-        .O(\number_of_flanks[7]_i_4_n_0 ));
-  LUT6 #(
-    .INIT(64'h7FFFFFFFFFFFFFFF)) 
-    \number_of_flanks[7]_i_5 
-       (.I0(\number_of_flanks_reg_n_0_[5] ),
-        .I1(\number_of_flanks_reg_n_0_[3] ),
         .I2(\number_of_flanks_reg_n_0_[0] ),
         .I3(\number_of_flanks_reg_n_0_[1] ),
         .I4(\number_of_flanks_reg_n_0_[2] ),
-        .I5(\number_of_flanks_reg_n_0_[4] ),
+        .I5(\number_of_flanks[3]_i_2_n_0 ),
+        .O(number_of_flanks_next[3]));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'h7FFFFFFF)) 
+    \number_of_flanks[3]_i_2 
+       (.I0(\number_of_flanks_reg_n_0_[6] ),
+        .I1(\number_of_flanks_reg_n_0_[5] ),
+        .I2(\number_of_flanks[7]_i_5_n_0 ),
+        .I3(\number_of_flanks_reg_n_0_[4] ),
+        .I4(\number_of_flanks_reg_n_0_[7] ),
+        .O(\number_of_flanks[3]_i_2_n_0 ));
+  LUT6 #(
+    .INIT(64'hA828282828282828)) 
+    \number_of_flanks[4]_i_1 
+       (.I0(\number_of_flanks[7]_i_4_n_0 ),
+        .I1(\number_of_flanks_reg_n_0_[4] ),
+        .I2(\number_of_flanks[7]_i_5_n_0 ),
+        .I3(\number_of_flanks_reg_n_0_[6] ),
+        .I4(\number_of_flanks_reg_n_0_[5] ),
+        .I5(\number_of_flanks_reg_n_0_[7] ),
+        .O(number_of_flanks_next[4]));
+  LUT6 #(
+    .INIT(64'hA888288828882888)) 
+    \number_of_flanks[5]_i_1 
+       (.I0(\number_of_flanks[7]_i_4_n_0 ),
+        .I1(\number_of_flanks_reg_n_0_[5] ),
+        .I2(\number_of_flanks[7]_i_5_n_0 ),
+        .I3(\number_of_flanks_reg_n_0_[4] ),
+        .I4(\number_of_flanks_reg_n_0_[6] ),
+        .I5(\number_of_flanks_reg_n_0_[7] ),
+        .O(number_of_flanks_next[5]));
+  LUT6 #(
+    .INIT(64'h8CCCCCCCC0000000)) 
+    \number_of_flanks[6]_i_1 
+       (.I0(\number_of_flanks_reg_n_0_[7] ),
+        .I1(\number_of_flanks[7]_i_4_n_0 ),
+        .I2(\number_of_flanks_reg_n_0_[4] ),
+        .I3(\number_of_flanks[7]_i_5_n_0 ),
+        .I4(\number_of_flanks_reg_n_0_[5] ),
+        .I5(\number_of_flanks_reg_n_0_[6] ),
+        .O(number_of_flanks_next[6]));
+  LUT4 #(
+    .INIT(16'hA2AA)) 
+    \number_of_flanks[7]_i_1 
+       (.I0(\number_of_flanks[7]_i_3_n_0 ),
+        .I1(is_Chart__0[1]),
+        .I2(is_Chart__0[2]),
+        .I3(\FSM_sequential_is_Chart[2]_i_6_n_0 ),
+        .O(number_of_flanks));
+  LUT6 #(
+    .INIT(64'hA888888888888888)) 
+    \number_of_flanks[7]_i_2 
+       (.I0(\number_of_flanks[7]_i_4_n_0 ),
+        .I1(\number_of_flanks_reg_n_0_[7] ),
+        .I2(\number_of_flanks_reg_n_0_[4] ),
+        .I3(\number_of_flanks[7]_i_5_n_0 ),
+        .I4(\number_of_flanks_reg_n_0_[5] ),
+        .I5(\number_of_flanks_reg_n_0_[6] ),
+        .O(number_of_flanks_next[7]));
+  LUT6 #(
+    .INIT(64'hAAAA0000AAA8AAAA)) 
+    \number_of_flanks[7]_i_3 
+       (.I0(clk_enable),
+        .I1(temporalCounter_i1[1]),
+        .I2(temporalCounter_i1[2]),
+        .I3(temporalCounter_i1[3]),
+        .I4(is_Chart__0[1]),
+        .I5(is_Chart__0[2]),
+        .O(\number_of_flanks[7]_i_3_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \number_of_flanks[7]_i_4 
+       (.I0(is_Chart__0[1]),
+        .I1(is_Chart__0[2]),
+        .O(\number_of_flanks[7]_i_4_n_0 ));
+  LUT4 #(
+    .INIT(16'h8000)) 
+    \number_of_flanks[7]_i_5 
+       (.I0(\number_of_flanks_reg_n_0_[1] ),
+        .I1(\number_of_flanks_reg_n_0_[0] ),
+        .I2(\number_of_flanks_reg_n_0_[3] ),
+        .I3(\number_of_flanks_reg_n_0_[2] ),
         .O(\number_of_flanks[7]_i_5_n_0 ));
   FDCE \number_of_flanks_reg[0] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[0]_i_1_n_0 ),
+        .D(number_of_flanks_next[0]),
         .Q(\number_of_flanks_reg_n_0_[0] ));
   FDCE \number_of_flanks_reg[1] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[1]_i_1_n_0 ),
+        .D(number_of_flanks_next[1]),
         .Q(\number_of_flanks_reg_n_0_[1] ));
   FDCE \number_of_flanks_reg[2] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[2]_i_1_n_0 ),
+        .D(number_of_flanks_next[2]),
         .Q(\number_of_flanks_reg_n_0_[2] ));
   FDCE \number_of_flanks_reg[3] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[3]_i_1_n_0 ),
+        .D(number_of_flanks_next[3]),
         .Q(\number_of_flanks_reg_n_0_[3] ));
   FDCE \number_of_flanks_reg[4] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[4]_i_1_n_0 ),
+        .D(number_of_flanks_next[4]),
         .Q(\number_of_flanks_reg_n_0_[4] ));
   FDCE \number_of_flanks_reg[5] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[5]_i_1_n_0 ),
+        .D(number_of_flanks_next[5]),
         .Q(\number_of_flanks_reg_n_0_[5] ));
   FDCE \number_of_flanks_reg[6] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(number_of_flanks_next),
+        .D(number_of_flanks_next[6]),
         .Q(\number_of_flanks_reg_n_0_[6] ));
   FDCE \number_of_flanks_reg[7] 
        (.C(clk),
         .CE(number_of_flanks),
         .CLR(reset),
-        .D(\number_of_flanks[7]_i_2_n_0 ),
+        .D(number_of_flanks_next[7]),
         .Q(\number_of_flanks_reg_n_0_[7] ));
   LUT3 #(
     .INIT(8'h08)) 
     \output_tmp[0]_i_1 
        (.I0(SDATA),
-        .I1(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
         .I2(is_Chart__0[2]),
         .O(output_tmp_next[0]));
-  (* SOFT_HLUTNM = "soft_lutpair12" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \output_tmp[10]_i_1 
-       (.I0(output_tmp[9]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
-        .O(output_tmp_next[10]));
-  LUT4 #(
-    .INIT(16'h8AAA)) 
-    \output_tmp[11]_i_1 
-       (.I0(\number_of_flanks[7]_i_3_n_0 ),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[1]),
-        .I3(is_Chart__0[0]),
-        .O(output_tmp_0));
-  (* SOFT_HLUTNM = "soft_lutpair13" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \output_tmp[11]_i_2 
-       (.I0(output_tmp[10]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
-        .O(output_tmp_next[11]));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \output_tmp[1]_i_1 
-       (.I0(output_tmp[0]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
-        .O(output_tmp_next[1]));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \output_tmp[2]_i_1 
-       (.I0(output_tmp[1]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
-        .O(output_tmp_next[2]));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \output_tmp[3]_i_1 
-       (.I0(output_tmp[2]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
-        .O(output_tmp_next[3]));
   (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h20)) 
+    \output_tmp[10]_i_1 
+       (.I0(output_tmp[9]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
+        .O(output_tmp_next[10]));
+  LUT5 #(
+    .INIT(32'hAAAA80AA)) 
+    \output_tmp[11]_i_1 
+       (.I0(\number_of_flanks[7]_i_3_n_0 ),
+        .I1(is_Chart__0[0]),
+        .I2(\output_tmp[11]_i_3_n_0 ),
+        .I3(is_Chart__0[1]),
+        .I4(is_Chart__0[2]),
+        .O(output_tmp_0));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT3 #(
+    .INIT(8'h20)) 
+    \output_tmp[11]_i_2 
+       (.I0(output_tmp[10]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
+        .O(output_tmp_next[11]));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'hFFFDFFFF)) 
+    \output_tmp[11]_i_3 
+       (.I0(\number_of_flanks[7]_i_5_n_0 ),
+        .I1(\number_of_flanks_reg_n_0_[5] ),
+        .I2(\number_of_flanks_reg_n_0_[6] ),
+        .I3(\number_of_flanks_reg_n_0_[7] ),
+        .I4(\number_of_flanks_reg_n_0_[4] ),
+        .O(\output_tmp[11]_i_3_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
+  LUT3 #(
+    .INIT(8'h20)) 
+    \output_tmp[1]_i_1 
+       (.I0(output_tmp[0]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
+        .O(output_tmp_next[1]));
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  LUT3 #(
+    .INIT(8'h20)) 
+    \output_tmp[2]_i_1 
+       (.I0(output_tmp[1]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
+        .O(output_tmp_next[2]));
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT3 #(
+    .INIT(8'h20)) 
+    \output_tmp[3]_i_1 
+       (.I0(output_tmp[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
+        .O(output_tmp_next[3]));
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT3 #(
+    .INIT(8'h20)) 
     \output_tmp[4]_i_1 
        (.I0(output_tmp[3]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
         .O(output_tmp_next[4]));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h20)) 
     \output_tmp[5]_i_1 
        (.I0(output_tmp[4]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
         .O(output_tmp_next[5]));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h20)) 
     \output_tmp[6]_i_1 
        (.I0(output_tmp[5]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
         .O(output_tmp_next[6]));
   (* SOFT_HLUTNM = "soft_lutpair9" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h20)) 
     \output_tmp[7]_i_1 
        (.I0(output_tmp[6]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
         .O(output_tmp_next[7]));
-  (* SOFT_HLUTNM = "soft_lutpair10" *) 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h20)) 
     \output_tmp[8]_i_1 
        (.I0(output_tmp[7]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
         .O(output_tmp_next[8]));
-  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT3 #(
-    .INIT(8'h08)) 
+    .INIT(8'h20)) 
     \output_tmp[9]_i_1 
        (.I0(output_tmp[8]),
-        .I1(is_Chart__0[1]),
-        .I2(is_Chart__0[2]),
+        .I1(is_Chart__0[2]),
+        .I2(is_Chart__0[1]),
         .O(output_tmp_next[9]));
   FDCE \output_tmp_reg[0] 
        (.C(clk),
@@ -744,61 +723,54 @@ module lanai_bd_ADC_DUT_0_0_Chart
         .D(output_tmp_next[9]),
         .Q(output_tmp[9]));
   LUT6 #(
-    .INIT(64'hD0DDD0DDD0DDD0D0)) 
+    .INIT(64'h3111111531111111)) 
     \temporalCounter_i1[0]_i_1 
        (.I0(temporalCounter_i1[0]),
-        .I1(\temporalCounter_i1[0]_i_2_n_0 ),
-        .I2(\FSM_sequential_is_Chart[2]_i_7_n_0 ),
-        .I3(\FSM_sequential_is_Chart[2]_i_5_n_0 ),
-        .I4(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
-        .I5(\FSM_sequential_is_Chart[2]_i_3_n_0 ),
-        .O(\Chart_1_output.temporalCounter_i1_temp [0]));
-  (* SOFT_HLUTNM = "soft_lutpair17" *) 
-  LUT4 #(
-    .INIT(16'h8000)) 
-    \temporalCounter_i1[0]_i_2 
-       (.I0(temporalCounter_i1[3]),
-        .I1(temporalCounter_i1[2]),
-        .I2(temporalCounter_i1[1]),
-        .I3(temporalCounter_i1[0]),
-        .O(\temporalCounter_i1[0]_i_2_n_0 ));
-  LUT5 #(
-    .INIT(32'h8A8A8A88)) 
-    \temporalCounter_i1[1]_i_1 
-       (.I0(\temporalCounter_i1[1]_i_2_n_0 ),
-        .I1(\FSM_sequential_is_Chart[2]_i_7_n_0 ),
-        .I2(\FSM_sequential_is_Chart[2]_i_5_n_0 ),
-        .I3(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
-        .I4(\FSM_sequential_is_Chart[2]_i_3_n_0 ),
-        .O(\Chart_1_output.temporalCounter_i1_temp [1]));
-  (* SOFT_HLUTNM = "soft_lutpair17" *) 
-  LUT4 #(
-    .INIT(16'h8FF0)) 
-    \temporalCounter_i1[1]_i_2 
-       (.I0(temporalCounter_i1[2]),
-        .I1(temporalCounter_i1[3]),
-        .I2(temporalCounter_i1[0]),
-        .I3(temporalCounter_i1[1]),
-        .O(\temporalCounter_i1[1]_i_2_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
-  LUT5 #(
-    .INIT(32'h8CC0C0C0)) 
-    \temporalCounter_i1[2]_i_1 
-       (.I0(temporalCounter_i1[3]),
-        .I1(\FSM_sequential_is_Chart[2]_i_7_n_0 ),
-        .I2(temporalCounter_i1[2]),
-        .I3(temporalCounter_i1[0]),
+        .I1(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
+        .I2(temporalCounter_i1[3]),
+        .I3(temporalCounter_i1[2]),
         .I4(temporalCounter_i1[1]),
-        .O(\Chart_1_output.temporalCounter_i1_temp [2]));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+        .I5(\temporalCounter_i1[1]_i_2_n_0 ),
+        .O(\Chart_1_output.temporalCounter_i1_temp [0]));
+  LUT6 #(
+    .INIT(64'h3111222A31112222)) 
+    \temporalCounter_i1[1]_i_1 
+       (.I0(temporalCounter_i1[0]),
+        .I1(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
+        .I2(temporalCounter_i1[3]),
+        .I3(temporalCounter_i1[2]),
+        .I4(temporalCounter_i1[1]),
+        .I5(\temporalCounter_i1[1]_i_2_n_0 ),
+        .O(\Chart_1_output.temporalCounter_i1_temp [1]));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
   LUT5 #(
-    .INIT(32'hA8888888)) 
+    .INIT(32'h04444444)) 
+    \temporalCounter_i1[1]_i_2 
+       (.I0(is_Chart__0[2]),
+        .I1(is_Chart__0[1]),
+        .I2(\number_of_flanks[7]_i_5_n_0 ),
+        .I3(\FSM_sequential_is_Chart[2]_i_8_n_0 ),
+        .I4(is_Chart__0[0]),
+        .O(\temporalCounter_i1[1]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT5 #(
+    .INIT(32'h0000EA6A)) 
+    \temporalCounter_i1[2]_i_1 
+       (.I0(temporalCounter_i1[2]),
+        .I1(temporalCounter_i1[0]),
+        .I2(temporalCounter_i1[1]),
+        .I3(temporalCounter_i1[3]),
+        .I4(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
+        .O(\Chart_1_output.temporalCounter_i1_temp [2]));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT5 #(
+    .INIT(32'h0000FF80)) 
     \temporalCounter_i1[3]_i_1 
-       (.I0(\FSM_sequential_is_Chart[2]_i_7_n_0 ),
-        .I1(temporalCounter_i1[3]),
-        .I2(temporalCounter_i1[0]),
-        .I3(temporalCounter_i1[1]),
-        .I4(temporalCounter_i1[2]),
+       (.I0(temporalCounter_i1[2]),
+        .I1(temporalCounter_i1[0]),
+        .I2(temporalCounter_i1[1]),
+        .I3(temporalCounter_i1[3]),
+        .I4(\FSM_sequential_is_Chart[2]_i_4_n_0 ),
         .O(\Chart_1_output.temporalCounter_i1_temp [3]));
   FDCE \temporalCounter_i1_reg[0] 
        (.C(clk),
@@ -824,124 +796,124 @@ module lanai_bd_ADC_DUT_0_0_Chart
         .CLR(reset),
         .D(\Chart_1_output.temporalCounter_i1_temp [3]),
         .Q(temporalCounter_i1[3]));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[0]_INST_0 
        (.I0(output_tmp[0]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[0]),
         .O(val[0]));
-  (* SOFT_HLUTNM = "soft_lutpair13" *) 
-  LUT5 #(
-    .INIT(32'hFFFB0008)) 
-    \val[10]_INST_0 
-       (.I0(output_tmp[10]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
-        .I4(Output_data_reg[10]),
-        .O(val[10]));
-  (* SOFT_HLUTNM = "soft_lutpair14" *) 
-  LUT5 #(
-    .INIT(32'hFFFB0008)) 
-    \val[11]_INST_0 
-       (.I0(output_tmp[11]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
-        .I4(Output_data_reg[11]),
-        .O(val[11]));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT5 #(
-    .INIT(32'hFFFB0008)) 
-    \val[1]_INST_0 
-       (.I0(output_tmp[1]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
-        .I4(Output_data_reg[1]),
-        .O(val[1]));
   (* SOFT_HLUTNM = "soft_lutpair5" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
+    \val[10]_INST_0 
+       (.I0(output_tmp[10]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
+        .I4(Output_data_reg[10]),
+        .O(val[10]));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT5 #(
+    .INIT(32'hFEFF0200)) 
+    \val[11]_INST_0 
+       (.I0(output_tmp[11]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
+        .I4(Output_data_reg[11]),
+        .O(val[11]));
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  LUT5 #(
+    .INIT(32'hFEFF0200)) 
+    \val[1]_INST_0 
+       (.I0(output_tmp[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
+        .I4(Output_data_reg[1]),
+        .O(val[1]));
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT5 #(
+    .INIT(32'hFEFF0200)) 
     \val[2]_INST_0 
        (.I0(output_tmp[2]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[2]),
         .O(val[2]));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[3]_INST_0 
        (.I0(output_tmp[3]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[3]),
         .O(val[3]));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[4]_INST_0 
        (.I0(output_tmp[4]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[4]),
         .O(val[4]));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[5]_INST_0 
        (.I0(output_tmp[5]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[5]),
         .O(val[5]));
   (* SOFT_HLUTNM = "soft_lutpair9" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[6]_INST_0 
        (.I0(output_tmp[6]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[6]),
         .O(val[6]));
-  (* SOFT_HLUTNM = "soft_lutpair10" *) 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[7]_INST_0 
        (.I0(output_tmp[7]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[7]),
         .O(val[7]));
-  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[8]_INST_0 
        (.I0(output_tmp[8]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[8]),
         .O(val[8]));
-  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT5 #(
-    .INIT(32'hFFFB0008)) 
+    .INIT(32'hFEFF0200)) 
     \val[9]_INST_0 
        (.I0(output_tmp[9]),
-        .I1(is_Chart__0[2]),
-        .I2(is_Chart__0[0]),
-        .I3(is_Chart__0[1]),
+        .I1(is_Chart__0[0]),
+        .I2(is_Chart__0[1]),
+        .I3(is_Chart__0[2]),
         .I4(Output_data_reg[9]),
         .O(val[9]));
 endmodule

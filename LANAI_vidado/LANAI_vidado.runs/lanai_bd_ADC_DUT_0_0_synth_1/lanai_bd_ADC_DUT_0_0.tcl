@@ -58,6 +58,7 @@ if {$::dispatch::connected} {
 OPTRACE "lanai_bd_ADC_DUT_0_0_synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
 set_param chipscope.maxJobs 3
+set_param xicom.use_bs_reader 1
 set_param project.vivado.isBlockSynthRun true
 OPTRACE "Creating in-memory project" START { }
 set_param ips.modRefOverrideMrefDirPath c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/mref
@@ -78,10 +79,11 @@ OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
   C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/ADC_DUT_pkg.vhd
+  C:/UDC/Master/LANAI/LANAI/HDL/adc2/hdlsrc/ADC/ADC_DUT_pkg.vhd
   C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/Chart.vhd
   C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/ADC_DUT.vhd
 }
-read_ip -quiet c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.srcs/sources_1/bd/lanai_bd/ip/lanai_bd_ADC_DUT_0_0/lanai_bd_ADC_DUT_0_0.xci
+read_ip -quiet C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.srcs/sources_1/bd/lanai_bd/ip/lanai_bd_ADC_DUT_0_0/lanai_bd_ADC_DUT_0_0.xci
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

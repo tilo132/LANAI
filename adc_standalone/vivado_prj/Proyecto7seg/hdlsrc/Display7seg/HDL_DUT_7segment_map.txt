@@ -1,5 +1,0 @@
- --> HDL_DUT_7segment_pkg
-HDL_DUT_7segment_tc --> HDL_DUT_7segment_tc
-Display7seg/HDL_DUT_7segment/Subsystem Reference/MATLAB Function --> MATLAB_Function
-Display7seg/HDL_DUT_7segment/Subsystem Reference --> Subsystem_Reference
-Display7seg/HDL_DUT_7segment --> HDL_DUT_7segment

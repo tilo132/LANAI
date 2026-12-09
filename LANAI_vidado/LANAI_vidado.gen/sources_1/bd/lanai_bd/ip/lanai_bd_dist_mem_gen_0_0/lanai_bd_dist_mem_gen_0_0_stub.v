@@ -1,0 +1,25 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+// Date        : Wed Dec  9 17:54:04 2026
+// Host        : IDEAPAD-5i running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub
+//               c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_dist_mem_gen_0_0/lanai_bd_dist_mem_gen_0_0_stub.v
+// Design      : lanai_bd_dist_mem_gen_0_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xc7a100tcsg324-1
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* CHECK_LICENSE_TYPE = "lanai_bd_dist_mem_gen_0_0,dist_mem_gen_v8_0_17,{}" *) (* core_generation_info = "lanai_bd_dist_mem_gen_0_0,dist_mem_gen_v8_0_17,{x_ipProduct=Vivado 2026.1,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=dist_mem_gen,x_ipVersion=8.0,x_ipCoreRevision=17,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_FAMILY=artix7,C_ADDR_WIDTH=12,C_DEFAULT_DATA=0,C_DEPTH=4096,C_HAS_CLK=1,C_HAS_D=0,C_HAS_DPO=0,C_HAS_DPRA=0,C_HAS_I_CE=0,C_HAS_QDPO=0,C_HAS_QDPO_CE=0,C_HAS_QDPO_CLK=0,C_HAS_QDPO_RST=0,C_HAS_QDPO_SRST=0,C_HAS_QSPO=0,C_HAS_QSPO_CE=0,C_HAS_QSPO_RST=0,C_HAS_QSPO_SRST=0,C_HAS_SPO=1,C_HAS_WE=0,C_MEM_INIT_FILE=lanai_bd_dist_mem_gen_0_0.mif,C_ELABORATION_DIR=./,C_MEM_TYPE=0,C_PIPELINE_STAGES=0,C_QCE_JOINED=0,C_QUALIFY_WE=0,C_READ_MIF=1,C_REG_A_D_INPUTS=1,C_REG_DPRA_INPUT=0,C_SYNC_ENABLE=1,C_WIDTH=32,C_PARSER_TYPE=1}" *) (* downgradeipidentifiedwarnings = "yes" *) 
+(* x_core_info = "dist_mem_gen_v8_0_17,Vivado 2026.1" *) 
+module lanai_bd_dist_mem_gen_0_0(a, clk, spo)
+/* synthesis syn_black_box black_box_pad_pin="a[11:0],spo[31:0]" */
+/* synthesis syn_force_seq_prim="clk" */;
+  input [11:0]a;
+  input clk /* synthesis syn_isclock = 1 */;
+  output [31:0]spo;
+endmodule

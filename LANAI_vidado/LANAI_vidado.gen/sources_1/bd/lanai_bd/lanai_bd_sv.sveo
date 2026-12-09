@@ -72,7 +72,9 @@ lanai_bd_sv your_instance_name (
   .adc_cs(adc_cs), // output wire adc_cs
   .adc_sclk(adc_sclk), // output wire adc_sclk
   .dac_d(dac_d), // output wire [7:0] dac_d
-  .dac_wr(dac_wr) // output wire dac_wr
+  .dac_wr(dac_wr), // output wire dac_wr
+  .anodes(anodes), // output wire [3:0] anodes
+  .catodes(catodes) // output wire [6:0] catodes
 );
 // INST_TAG_END ------  End cut for WRAPPER INSTANTIATION Template  ------
 

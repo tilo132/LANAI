@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"lanai_bd": {
+			"proto_instances": {
+			}
+		}
+	}
+}

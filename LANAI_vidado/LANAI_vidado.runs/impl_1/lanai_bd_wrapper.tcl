@@ -107,6 +107,7 @@ set rc [catch {
   create_msg_db write_bitstream.pb
   set_param general.usePosixSpawnForFork 1
   set_param chipscope.maxJobs 3
+  set_param xicom.use_bs_reader 1
   set_param runs.launchOptions { -jobs 6  }
   open_checkpoint lanai_bd_wrapper_routed.dcp
   set_property webtalk.parent_dir C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.cache/wt [current_project]

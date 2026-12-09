@@ -1,0 +1,1 @@
+var modelInfo = {model:"LOGIC_DUT2"};var modelHierarchy=[{model:"LOGIC_DUT2",relativePath:"_internal.html",parent:"null"},];var AddCode = true;var rptComponent = "HDL";

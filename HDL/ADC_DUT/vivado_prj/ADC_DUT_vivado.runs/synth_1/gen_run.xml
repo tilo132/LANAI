@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xa7a100tcsg324-1I" LaunchTime="1796041484">
+<GenRun Id="synth_1" LaunchPart="xa7a100tcsg324-1I" LaunchTime="1796810360">
   <File Type="PA-TCL" Name="ADC_DUT.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="ADC_DUT_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="ADC_DUT_reports.tcl"/>
   <File Type="RDS-RDS" Name="ADC_DUT.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="ADC_DUT_drc_synth.rpt"/>
   <File Type="RDS-UTIL" Name="ADC_DUT_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="ADC_DUT_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="ADC_DUT.dcp"/>

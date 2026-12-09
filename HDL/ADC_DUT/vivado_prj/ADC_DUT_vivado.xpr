@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="72" Path="C:/UDC/Master/LANAI/LANAI/hdl_prj/vivado_prj/ADC_DUT_vivado.xpr">
+<Project Product="Vivado" Version="7" Minor="72" Path="C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/vivado_prj/ADC_DUT_vivado.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="ee75e4437d9342999cabcb07976e414f"/>

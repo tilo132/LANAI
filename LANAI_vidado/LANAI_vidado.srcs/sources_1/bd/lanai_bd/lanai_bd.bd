@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xF73EBD5E2008C3B4",
+      "boundary_crc": "0xEF66A56B5DDED6D1",
       "device": "xc7a100tcsg324-1",
       "gen_directory": "../../../../LANAI_vidado.gen/sources_1/bd/lanai_bd",
       "name": "lanai_bd",
@@ -13,9 +13,13 @@
     "design_tree": {
       "ADC_DUT_0": "",
       "DAC_DUT_0": "",
-      "LOGIC_DUT_0": "",
       "TIMER_DUT_0": "",
-      "xlconstant_0": ""
+      "xlconstant_0": "",
+      "HDL_DUT_7segment_0": "",
+      "c_counter_binary_0": "",
+      "xlconstant_1": "",
+      "LOGIC_DUT2_0": "",
+      "dist_mem_gen_0": ""
     },
     "ports": {
       "clk": {
@@ -69,7 +73,19 @@
         "direction": "O"
       },
       "adc_sclk": {
-        "direction": "O"
+        "direction": "O",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": [
+              "xilinx.com:interface:datatypes:1.0 {",
+              "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+              "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+              "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+              "}"
+            ],
+            "value_src": "ip_prop"
+          }
+        }
       },
       "dac_d": {
         "direction": "O",
@@ -78,6 +94,16 @@
       },
       "dac_wr": {
         "direction": "O"
+      },
+      "anodes": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "catodes": {
+        "direction": "O",
+        "left": "6",
+        "right": "0"
       }
     },
     "components": {
@@ -128,12 +154,36 @@
             "direction": "O"
           },
           "SCLK": {
-            "direction": "O"
+            "direction": "O",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
           },
           "val": {
             "direction": "O",
             "left": "11",
-            "right": "0"
+            "right": "0",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
           }
         }
       },
@@ -177,7 +227,19 @@
           "sine": {
             "direction": "I",
             "left": "7",
-            "right": "0"
+            "right": "0",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
           },
           "ce_out": {
             "direction": "O"
@@ -186,58 +248,6 @@
             "direction": "O"
           },
           "D0_7": {
-            "direction": "O",
-            "left": "7",
-            "right": "0"
-          }
-        }
-      },
-      "LOGIC_DUT_0": {
-        "vlnv": "xilinx.com:module_ref:LOGIC_DUT:1.0",
-        "ip_revision": "1",
-        "xci_name": "lanai_bd_LOGIC_DUT_0_0",
-        "xci_path": "ip\\lanai_bd_LOGIC_DUT_0_0\\lanai_bd_LOGIC_DUT_0_0.xci",
-        "inst_hier_path": "LOGIC_DUT_0",
-        "has_run_ip_tcl": "true",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "LOGIC_DUT",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "reset",
-                "value_src": "constant"
-              },
-              "CLK_DOMAIN": {
-                "value": "lanai_bd_clk_0",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "clk_enable": {
-            "direction": "I"
-          },
-          "val": {
-            "direction": "I",
-            "left": "11",
-            "right": "0"
-          },
-          "enable": {
-            "direction": "I"
-          },
-          "ce_out": {
-            "direction": "O"
-          },
-          "sine": {
             "direction": "O",
             "left": "7",
             "right": "0"
@@ -293,6 +303,214 @@
         "xci_path": "ip\\lanai_bd_xlconstant_0_0\\lanai_bd_xlconstant_0_0.xci",
         "inst_hier_path": "xlconstant_0",
         "has_run_ip_tcl": "true"
+      },
+      "HDL_DUT_7segment_0": {
+        "vlnv": "xilinx.com:module_ref:HDL_DUT_7segment:1.0",
+        "ip_revision": "1",
+        "xci_name": "lanai_bd_HDL_DUT_7segment_0_0",
+        "xci_path": "ip\\lanai_bd_HDL_DUT_7segment_0_0\\lanai_bd_HDL_DUT_7segment_0_0.xci",
+        "inst_hier_path": "HDL_DUT_7segment_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "HDL_DUT_7segment",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "lanai_bd_clk_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_enable": {
+            "direction": "I"
+          },
+          "Data": {
+            "direction": "I",
+            "left": "15",
+            "right": "0",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "ce_out": {
+            "direction": "O"
+          },
+          "Anodes": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "Catodes": {
+            "direction": "O",
+            "left": "6",
+            "right": "0"
+          }
+        }
+      },
+      "c_counter_binary_0": {
+        "vlnv": "xilinx.com:ip:c_counter_binary:12.0",
+        "ip_revision": "23",
+        "xci_name": "lanai_bd_c_counter_binary_0_0",
+        "xci_path": "ip\\lanai_bd_c_counter_binary_0_0\\lanai_bd_c_counter_binary_0_0.xci",
+        "inst_hier_path": "c_counter_binary_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "Output_Width": {
+            "value": "8"
+          }
+        }
+      },
+      "xlconstant_1": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "11",
+        "xci_name": "lanai_bd_xlconstant_1_0",
+        "xci_path": "ip\\lanai_bd_xlconstant_1_0\\lanai_bd_xlconstant_1_0.xci",
+        "inst_hier_path": "xlconstant_1",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "700"
+          },
+          "CONST_WIDTH": {
+            "value": "32"
+          }
+        }
+      },
+      "LOGIC_DUT2_0": {
+        "vlnv": "xilinx.com:module_ref:LOGIC_DUT2:1.0",
+        "ip_revision": "1",
+        "xci_name": "lanai_bd_LOGIC_DUT2_0_0",
+        "xci_path": "ip\\lanai_bd_LOGIC_DUT2_0_0\\lanai_bd_LOGIC_DUT2_0_0.xci",
+        "inst_hier_path": "LOGIC_DUT2_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "LOGIC_DUT2",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "lanai_bd_clk_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_enable": {
+            "direction": "I"
+          },
+          "val": {
+            "direction": "I",
+            "left": "31",
+            "right": "0",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "enable": {
+            "direction": "I"
+          },
+          "ce_out": {
+            "direction": "O",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "sine": {
+            "direction": "O",
+            "left": "7",
+            "right": "0",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "DATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value data} bitwidth {attribs {resolve_type generated dependency bitwidth format long minimum",
+                  "{} maximum {}} value 8} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool",
+                  "minimum {} maximum {}} value false}}}} DATA_WIDTH 8",
+                  "}"
+                ],
+                "value_src": "ip_prop"
+              }
+            }
+          }
+        }
+      },
+      "dist_mem_gen_0": {
+        "vlnv": "xilinx.com:ip:dist_mem_gen:8.0",
+        "ip_revision": "17",
+        "xci_name": "lanai_bd_dist_mem_gen_0_0",
+        "xci_path": "ip\\lanai_bd_dist_mem_gen_0_0\\lanai_bd_dist_mem_gen_0_0.xci",
+        "inst_hier_path": "dist_mem_gen_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "coefficient_file": {
+            "value": "../../../../../../../tuningWord.coe"
+          },
+          "data_width": {
+            "value": "32"
+          },
+          "depth": {
+            "value": "4096"
+          },
+          "input_options": {
+            "value": "registered"
+          },
+          "memory_type": {
+            "value": "rom"
+          }
+        }
       }
     },
     "nets": {
@@ -311,7 +529,7 @@
       "ADC_DUT_0_val": {
         "ports": [
           "ADC_DUT_0/val",
-          "LOGIC_DUT_0/val"
+          "dist_mem_gen_0/a"
         ]
       },
       "DAC_DUT_0_D0_7": {
@@ -326,9 +544,21 @@
           "dac_wr"
         ]
       },
-      "LOGIC_DUT_0_sine": {
+      "HDL_DUT_7segment_0_Anodes": {
         "ports": [
-          "LOGIC_DUT_0/sine",
+          "HDL_DUT_7segment_0/Anodes",
+          "anodes"
+        ]
+      },
+      "HDL_DUT_7segment_0_Catodes": {
+        "ports": [
+          "HDL_DUT_7segment_0/Catodes",
+          "catodes"
+        ]
+      },
+      "LOGIC_DUT2_0_sine": {
+        "ports": [
+          "LOGIC_DUT2_0/sine",
           "DAC_DUT_0/sine"
         ]
       },
@@ -348,28 +578,48 @@
         "ports": [
           "clk",
           "TIMER_DUT_0/clk",
+          "DAC_DUT_0/clk",
+          "HDL_DUT_7segment_0/clk",
+          "c_counter_binary_0/CLK",
           "ADC_DUT_0/clk",
-          "LOGIC_DUT_0/clk",
-          "DAC_DUT_0/clk"
+          "LOGIC_DUT2_0/clk",
+          "dist_mem_gen_0/clk"
         ]
+      },
+      "dist_mem_gen_0_spo": {
+        "ports": [
+          "dist_mem_gen_0/spo",
+          "LOGIC_DUT2_0/val",
+          "HDL_DUT_7segment_0/Data"
+        ],
+        "hdl_attributes": {
+          "DEBUG": {
+            "value": "true"
+          },
+          "MARK_DEBUG": {
+            "value": "true"
+          }
+        }
       },
       "reset_0_1": {
         "ports": [
           "reset",
           "TIMER_DUT_0/reset",
           "DAC_DUT_0/reset",
-          "LOGIC_DUT_0/reset",
-          "ADC_DUT_0/reset"
+          "HDL_DUT_7segment_0/reset",
+          "ADC_DUT_0/reset",
+          "LOGIC_DUT2_0/reset"
         ]
       },
       "xlconstant_0_dout": {
         "ports": [
           "xlconstant_0/dout",
-          "TIMER_DUT_0/clk_enable",
           "ADC_DUT_0/clk_enable",
-          "LOGIC_DUT_0/clk_enable",
+          "TIMER_DUT_0/clk_enable",
+          "LOGIC_DUT2_0/enable",
+          "LOGIC_DUT2_0/clk_enable",
+          "HDL_DUT_7segment_0/clk_enable",
           "DAC_DUT_0/clk_enable",
-          "LOGIC_DUT_0/enable",
           "DAC_DUT_0/enable"
         ]
       }

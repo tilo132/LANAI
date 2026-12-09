@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/UDC/Master/LANAI/LANAI/hdl_prj/vivado_prj/ADC_DUT_vivado.runs/synth_1/ADC_DUT.tcl"
+  variable script "C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/vivado_prj/ADC_DUT_vivado.runs/synth_1/ADC_DUT.tcl"
   variable category "vivado_synth"
 }
 
@@ -63,17 +63,17 @@ create_project -in_memory -part xa7a100tcsg324-1I
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir C:/UDC/Master/LANAI/LANAI/hdl_prj/vivado_prj/ADC_DUT_vivado.cache/wt [current_project]
-set_property parent.project_path C:/UDC/Master/LANAI/LANAI/hdl_prj/vivado_prj/ADC_DUT_vivado.xpr [current_project]
+set_property webtalk.parent_dir C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/vivado_prj/ADC_DUT_vivado.cache/wt [current_project]
+set_property parent.project_path C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/vivado_prj/ADC_DUT_vivado.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  C:/UDC/Master/LANAI/LANAI/hdl_prj/hdlsrc/ADC/ADC_DUT_pkg.vhd
-  C:/UDC/Master/LANAI/LANAI/hdl_prj/hdlsrc/ADC/Chart.vhd
-  C:/UDC/Master/LANAI/LANAI/hdl_prj/hdlsrc/ADC/ADC_DUT.vhd
+  C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/ADC_DUT_pkg.vhd
+  C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/Chart.vhd
+  C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/ADC_DUT.vhd
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -84,8 +84,8 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/UDC/Master/LANAI/LANAI/hdl_prj/hdlsrc/ADC/clock_constraint.xdc
-set_property used_in_implementation false [get_files C:/UDC/Master/LANAI/LANAI/hdl_prj/hdlsrc/ADC/clock_constraint.xdc]
+read_xdc C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/clock_constraint.xdc
+set_property used_in_implementation false [get_files C:/UDC/Master/LANAI/LANAI/HDL/ADC_DUT/hdlsrc/ADC/clock_constraint.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 close [open __synthesis_is_running__ w]

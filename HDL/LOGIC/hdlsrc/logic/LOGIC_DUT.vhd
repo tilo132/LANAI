@@ -47,7 +47,8 @@ ENTITY LOGIC_DUT IS
         val                               :   IN    std_logic_vector(11 DOWNTO 0);  -- ufix12
         enable                            :   IN    std_logic;
         ce_out                            :   OUT   std_logic;
-        sine                              :   OUT   std_logic_vector(7 DOWNTO 0)  -- uint8
+        sine                              :   OUT   std_logic_vector(7 DOWNTO 0);  -- uint8
+        count_out                         :   OUT   std_logic_vector(31 DOWNTO 0)
         );
 END LOGIC_DUT;
 
@@ -1363,7 +1364,9 @@ BEGIN
 
   val_unsigned <= unsigned(val);
 
-  Direct_Lookup_Table_n_D_out1 <= Direct_Lookup_Table_n_D_data(to_integer(val_unsigned));
+  --Direct_Lookup_Table_n_D_out1 <= Direct_Lookup_Table_n_D_data(to_integer(val_unsigned));
+  Direct_Lookup_Table_n_D_out1 <= Direct_Lookup_Table_n_D_data(700);
+
 
   enb <= clk_enable;
 
@@ -1394,6 +1397,7 @@ BEGIN
 
 
   sine <= std_logic_vector(Direct_Lookup_Table_n_D_1_out1_1);
+  count_out <= count;
 
   ce_out <= clk_enable;
 

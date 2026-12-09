@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date         : Tue Dec  1 12:28:25 2026
+| Date         : Wed Dec  9 18:05:45 2026
 | Host         : IDEAPAD-5i running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file lanai_bd_wrapper_control_sets_placed.rpt
 | Design       : lanai_bd_wrapper
@@ -23,8 +23,8 @@ Table of Contents
 +----------------------------------------------------------+-------+
 |                          Status                          | Count |
 +----------------------------------------------------------+-------+
-| Total control sets                                       |     5 |
-|    Minimum number of control sets                        |     5 |
+| Total control sets                                       |     8 |
+|    Minimum number of control sets                        |     8 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
 | Unused register locations in slices containing registers |    16 |
@@ -39,15 +39,15 @@ Table of Contents
 +--------------------+-------+
 |       Fanout       | Count |
 +--------------------+-------+
-| Total control sets |     5 |
+| Total control sets |     8 |
 | >= 0 to < 4        |     1 |
 | >= 4 to < 6        |     0 |
 | >= 6 to < 8        |     0 |
-| >= 8 to < 10       |     2 |
+| >= 8 to < 10       |     3 |
 | >= 10 to < 12      |     0 |
 | >= 12 to < 14      |     1 |
 | >= 14 to < 16      |     0 |
-| >= 16              |     1 |
+| >= 16              |     3 |
 +--------------------+-------+
 * Control sets can be remapped at either synth_design or opt_design
 
@@ -58,26 +58,29 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |               0 |            0 |
-| No           | No                    | Yes                    |              89 |           26 |
-| No           | Yes                   | No                     |               0 |            0 |
+| No           | No                    | No                     |              71 |           60 |
+| No           | No                    | Yes                    |              88 |           25 |
+| No           | Yes                   | No                     |              18 |            5 |
 | Yes          | No                    | No                     |               0 |            0 |
-| Yes          | No                    | Yes                    |              31 |           10 |
-| Yes          | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |              31 |            9 |
+| Yes          | Yes                   | No                     |               8 |            3 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
 4. Detailed Control Set Information
 -----------------------------------
 
-+----------------+-------------------------------------------------------+------------------+------------------+----------------+--------------+
-|  Clock Signal  |                     Enable Signal                     | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
-+----------------+-------------------------------------------------------+------------------+------------------+----------------+--------------+
-|  clk_IBUF_BUFG | lanai_bd_i/ADC_DUT_0/inst/u_Chart/is_Chart[0]         | reset_IBUF       |                2 |              3 |         1.50 |
-|  clk_IBUF_BUFG | lanai_bd_i/DAC_DUT_0/inst/u_Counter/E[0]              | reset_IBUF       |                2 |              8 |         4.00 |
-|  clk_IBUF_BUFG | lanai_bd_i/ADC_DUT_0/inst/u_Chart/number_of_flanks[0] | reset_IBUF       |                3 |              8 |         2.67 |
-|  clk_IBUF_BUFG | lanai_bd_i/ADC_DUT_0/inst/u_Chart/output_tmp_0[0]     | reset_IBUF       |                3 |             12 |         4.00 |
-|  clk_IBUF_BUFG |                                                       | reset_IBUF       |               26 |             89 |         3.42 |
-+----------------+-------------------------------------------------------+------------------+------------------+----------------+--------------+
++----------------+------------------------------------------------------------------+--------------------------------------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                           Enable Signal                          |                             Set/Reset Signal                             | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+------------------------------------------------------------------+--------------------------------------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | lanai_bd_i/ADC_DUT_0/inst/u_Chart/is_Chart[0]                    | reset_IBUF                                                               |                1 |              3 |         3.00 |
+|  clk_IBUF_BUFG | lanai_bd_i/HDL_DUT_7segment_0/inst/u_HDL_DUT_7segment_tc/phase_0 | reset_IBUF                                                               |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | lanai_bd_i/ADC_DUT_0/inst/u_Chart/number_of_flanks[0]            | reset_IBUF                                                               |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | lanai_bd_i/DAC_DUT_0/inst/u_Counter/E[0]                         | reset_IBUF                                                               |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | lanai_bd_i/ADC_DUT_0/inst/u_Chart/output_tmp_0[0]                | reset_IBUF                                                               |                3 |             12 |         4.00 |
+|  clk_IBUF_BUFG |                                                                  | lanai_bd_i/HDL_DUT_7segment_0/inst/u_HDL_DUT_7segment_tc/count500000[18] |                5 |             18 |         3.60 |
+|  clk_IBUF_BUFG |                                                                  |                                                                          |               60 |             71 |         1.18 |
+|  clk_IBUF_BUFG |                                                                  | reset_IBUF                                                               |               25 |             88 |         3.52 |
++----------------+------------------------------------------------------------------+--------------------------------------------------------------------------+------------------+----------------+--------------+
 
 

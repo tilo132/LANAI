@@ -12,13 +12,25 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_AD
 # IP: bd/lanai_bd/ip/lanai_bd_DAC_DUT_0_0/lanai_bd_DAC_DUT_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_DAC_DUT_0_0 || ORIG_REF_NAME==lanai_bd_DAC_DUT_0_0} -quiet] -quiet
 
-# IP: bd/lanai_bd/ip/lanai_bd_LOGIC_DUT_0_0/lanai_bd_LOGIC_DUT_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_LOGIC_DUT_0_0 || ORIG_REF_NAME==lanai_bd_LOGIC_DUT_0_0} -quiet] -quiet
-
 # IP: bd/lanai_bd/ip/lanai_bd_TIMER_DUT_0_0/lanai_bd_TIMER_DUT_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_TIMER_DUT_0_0 || ORIG_REF_NAME==lanai_bd_TIMER_DUT_0_0} -quiet] -quiet
 
 # IP: bd/lanai_bd/ip/lanai_bd_xlconstant_0_0/lanai_bd_xlconstant_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_xlconstant_0_0 || ORIG_REF_NAME==lanai_bd_xlconstant_0_0} -quiet] -quiet
+
+# IP: bd/lanai_bd/ip/lanai_bd_HDL_DUT_7segment_0_0/lanai_bd_HDL_DUT_7segment_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_HDL_DUT_7segment_0_0 || ORIG_REF_NAME==lanai_bd_HDL_DUT_7segment_0_0} -quiet] -quiet
+
+# IP: bd/lanai_bd/ip/lanai_bd_c_counter_binary_0_0/lanai_bd_c_counter_binary_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_c_counter_binary_0_0 || ORIG_REF_NAME==lanai_bd_c_counter_binary_0_0} -quiet] -quiet
+
+# IP: bd/lanai_bd/ip/lanai_bd_xlconstant_1_0/lanai_bd_xlconstant_1_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_xlconstant_1_0 || ORIG_REF_NAME==lanai_bd_xlconstant_1_0} -quiet] -quiet
+
+# IP: bd/lanai_bd/ip/lanai_bd_LOGIC_DUT2_0_0/lanai_bd_LOGIC_DUT2_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_LOGIC_DUT2_0_0 || ORIG_REF_NAME==lanai_bd_LOGIC_DUT2_0_0} -quiet] -quiet
+
+# IP: bd/lanai_bd/ip/lanai_bd_dist_mem_gen_0_0/lanai_bd_dist_mem_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==lanai_bd_dist_mem_gen_0_0 || ORIG_REF_NAME==lanai_bd_dist_mem_gen_0_0} -quiet] -quiet
 
 # XDC: c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/lanai_bd_ooc.xdc

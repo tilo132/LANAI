@@ -1,35 +1,44 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.974475",
-   "Default View_TopLeft":"-171,-89",
+   "Default View_ScaleFactor":"1.01532",
+   "Default View_TopLeft":"518,51",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
 #  -string -flagsOSRD
-preplace port port-id_clk -pg 1 -lvl 0 -x -60 -y 150 -defaultsOSRD
-preplace port port-id_reset -pg 1 -lvl 0 -x -60 -y 120 -defaultsOSRD
-preplace port port-id_adc_sdata -pg 1 -lvl 0 -x -60 -y 290 -defaultsOSRD
-preplace port port-id_adc_cs -pg 1 -lvl 5 -x 1020 -y 50 -defaultsOSRD
-preplace port port-id_adc_sclk -pg 1 -lvl 5 -x 1020 -y 290 -defaultsOSRD
-preplace port port-id_dac_wr -pg 1 -lvl 5 -x 1020 -y 190 -defaultsOSRD
-preplace portBus dac_d -pg 1 -lvl 5 -x 1020 -y 220 -defaultsOSRD
-preplace inst ADC_DUT_0 -pg 1 -lvl 2 -x 330 -y 200 -defaultsOSRD
-preplace inst DAC_DUT_0 -pg 1 -lvl 4 -x 870 -y 190 -defaultsOSRD
-preplace inst LOGIC_DUT_0 -pg 1 -lvl 3 -x 600 -y 180 -defaultsOSRD
-preplace inst TIMER_DUT_0 -pg 1 -lvl 1 -x 80 -y 210 -defaultsOSRD
-preplace inst xlconstant_0 -pg 1 -lvl 1 -x 80 -y 390 -defaultsOSRD
-preplace netloc TIMER_DUT_0_trigger 1 1 1 190 220n
-preplace netloc ADC_DUT_0_val 1 2 1 480 200n
-preplace netloc LOGIC_DUT_0_sine 1 3 1 720 190n
-preplace netloc xlconstant_0_dout 1 0 4 -30 300 200 300 460 60 740
-preplace netloc clk_0_1 1 0 4 -30 130 210 100 470 70 750
-preplace netloc reset_0_1 1 0 4 -40 120 190 90 480 80 720
-preplace netloc SDATA_0_1 1 0 2 NJ 290 210J
-preplace netloc ADC_DUT_0_CS 1 2 3 450J 50 NJ 50 NJ
-preplace netloc ADC_DUT_0_SCLK 1 2 3 450J 290 NJ 290 NJ
-preplace netloc DAC_DUT_0_D0_7 1 4 1 990 210n
-preplace netloc DAC_DUT_0_WR 1 4 1 N 190
-levelinfo -pg 1 -60 80 330 600 870 1020
-pagesize -pg 1 -db -bbox -sgen -180 -60 1150 450
+preplace port port-id_clk -pg 1 -lvl 0 -x -180 -y 150 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x -180 -y 120 -defaultsOSRD
+preplace port port-id_adc_sdata -pg 1 -lvl 0 -x -180 -y 290 -defaultsOSRD
+preplace port port-id_adc_cs -pg 1 -lvl 6 -x 1520 -y 50 -defaultsOSRD
+preplace port port-id_adc_sclk -pg 1 -lvl 6 -x 1520 -y 290 -defaultsOSRD
+preplace port port-id_dac_wr -pg 1 -lvl 6 -x 1520 -y 190 -defaultsOSRD
+preplace portBus dac_d -pg 1 -lvl 6 -x 1520 -y 220 -defaultsOSRD
+preplace portBus anodes -pg 1 -lvl 6 -x 1520 -y 400 -defaultsOSRD
+preplace portBus catodes -pg 1 -lvl 6 -x 1520 -y 430 -defaultsOSRD
+preplace inst ADC_DUT_0 -pg 1 -lvl 2 -x 580 -y 200 -defaultsOSRD
+preplace inst DAC_DUT_0 -pg 1 -lvl 5 -x 1380 -y 190 -defaultsOSRD
+preplace inst TIMER_DUT_0 -pg 1 -lvl 1 -x 310 -y 210 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x 310 -y 390 -defaultsOSRD
+preplace inst HDL_DUT_7segment_0 -pg 1 -lvl 4 -x 1120 -y 410 -defaultsOSRD
+preplace inst c_counter_binary_0 -pg 1 -lvl 2 -x 580 -y 340 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 2 -x 580 -y 30 -defaultsOSRD
+preplace inst LOGIC_DUT2_0 -pg 1 -lvl 4 -x 1120 -y 170 -defaultsOSRD
+preplace inst dist_mem_gen_0 -pg 1 -lvl 3 -x 830 -y 60 -defaultsOSRD
+preplace netloc ADC_DUT_0_CS 1 2 4 NJ 190 930 50 NJ 50 NJ
+preplace netloc DAC_DUT_0_D0_7 1 5 1 1500 210n
+preplace netloc DAC_DUT_0_WR 1 5 1 N 190
+preplace netloc SDATA_0_1 1 0 2 NJ 290 460J
+preplace netloc HDL_DUT_7segment_0_Anodes 1 4 2 1260J 400 NJ
+preplace netloc HDL_DUT_7segment_0_Catodes 1 4 2 NJ 430 NJ
+preplace netloc reset_0_1 1 0 5 190 300 440 400 N 400 970 70 1250J
+preplace netloc clk_0_1 1 0 5 200 130 430 100 730 130 980 60 1260J
+preplace netloc dist_mem_gen_0_spo 1 3 1 960 60n
+preplace netloc LOGIC_DUT2_0_sine 1 4 1 1250 180n
+preplace netloc ADC_DUT_0_SCLK 1 2 4 700 290 NJ 290 NJ 290 NJ
+preplace netloc ADC_DUT_0_val 1 2 1 710 50n
+preplace netloc TIMER_DUT_0_trigger 1 1 1 420 220n
+preplace netloc xlconstant_0_dout 1 0 5 200 310 450 410 N 410 990 270 1260
+levelinfo -pg 1 -180 310 580 830 1120 1380 1520
+pagesize -pg 1 -db -bbox -sgen -300 -360 1650 710
 "
 }
-
+0

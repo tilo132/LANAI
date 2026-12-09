@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../bd/lanai_bd/ip/lanai_bd_c_counter_binary_0_0/sim/lanai_bd_c_counter_binary_0_0.vhd" \
+
+# Do not sort compile order
+nosort

@@ -59,7 +59,9 @@ COMPONENT lanai_bd
     adc_cs : OUT STD_LOGIC;
     adc_sclk : OUT STD_LOGIC;
     dac_d : OUT STD_LOGIC_VECTOR(7 DOWNTO 0);
-    dac_wr : OUT STD_LOGIC
+    dac_wr : OUT STD_LOGIC;
+    anodes : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);
+    catodes : OUT STD_LOGIC_VECTOR(6 DOWNTO 0)
   );
 END COMPONENT;
 -- COMP_TAG_END ------  End cut for COMPONENT Declaration  ------
@@ -76,7 +78,9 @@ your_instance_name : lanai_bd
     adc_cs => adc_cs,
     adc_sclk => adc_sclk,
     dac_d => dac_d,
-    dac_wr => dac_wr
+    dac_wr => dac_wr,
+    anodes => anodes,
+    catodes => catodes
   );
 -- INST_TAG_END ------  End cut for INSTANTIATION Template  ------
 

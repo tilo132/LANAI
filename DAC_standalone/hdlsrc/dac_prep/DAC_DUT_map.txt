@@ -1,2 +1,0 @@
-dac_prep/DAC_DUT/Counter --> Counter
-dac_prep/DAC_DUT --> DAC_DUT

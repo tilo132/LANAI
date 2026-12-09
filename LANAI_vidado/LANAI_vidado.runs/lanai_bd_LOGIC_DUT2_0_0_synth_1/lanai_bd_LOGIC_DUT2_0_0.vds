@@ -1,0 +1,224 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 14-oct-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  9 16:53:04 2026
+# Process ID         : 11576
+# Current directory  : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1
+# Command line       : vivado.exe -log lanai_bd_LOGIC_DUT2_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lanai_bd_LOGIC_DUT2_0_0.tcl
+# Log file           : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1/lanai_bd_LOGIC_DUT2_0_0.vds
+# Journal file       : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1\vivado.jou
+# Running On         : IDEAPAD-5i
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16890 MB
+# Swap memory        : 10658 MB
+# Total Virtual      : 27548 MB
+# Available Virtual  : 3641 MB
+#-----------------------------------------------------------
+source lanai_bd_LOGIC_DUT2_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:14 . Memory (MB): peak = 586.160 ; gain = 268.082
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+Command: synth_design -top lanai_bd_LOGIC_DUT2_0_0 -part xc7a100tcsg324-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 21220
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1176.285 ; gain = 570.375
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lanai_bd_LOGIC_DUT2_0_0' [c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_LOGIC_DUT2_0_0/synth/lanai_bd_LOGIC_DUT2_0_0.v:53]
+INFO: [Synth 8-638] synthesizing module 'LOGIC_DUT2' [C:/UDC/Master/LANAI/LANAI/HDL/LOGIC_NEW_2/hdlsrc/full_system/LOGIC_DUT2.vhd:55]
+INFO: [Synth 8-3491] module 'Configuration2' declared at 'C:/UDC/Master/LANAI/LANAI/HDL/LOGIC_NEW_2/hdlsrc/full_system/Configuration2.vhd:23' bound to instance 'u_Configuration2' of component 'Configuration2' [C:/UDC/Master/LANAI/LANAI/HDL/LOGIC_NEW_2/hdlsrc/full_system/LOGIC_DUT2.vhd:340]
+INFO: [Synth 8-638] synthesizing module 'Configuration2' [C:/UDC/Master/LANAI/LANAI/HDL/LOGIC_NEW_2/hdlsrc/full_system/Configuration2.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'Configuration2' (0#1) [C:/UDC/Master/LANAI/LANAI/HDL/LOGIC_NEW_2/hdlsrc/full_system/Configuration2.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'LOGIC_DUT2' (0#1) [C:/UDC/Master/LANAI/LANAI/HDL/LOGIC_NEW_2/hdlsrc/full_system/LOGIC_DUT2.vhd:55]
+INFO: [Synth 8-6155] done synthesizing module 'lanai_bd_LOGIC_DUT2_0_0' (0#1) [c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_LOGIC_DUT2_0_0/synth/lanai_bd_LOGIC_DUT2_0_0.v:53]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1297.949 ; gain = 692.039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1297.949 ; gain = 692.039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1297.949 ; gain = 692.039
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1297.949 ; gain = 692.039
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
++---ROMs : 
+	                    ROMs := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1499.461 ; gain = 893.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------------------+-------------------------------------------+---------------+----------------+
+|Module Name             | RTL Object                                | Depth x Width | Implemented As | 
++------------------------+-------------------------------------------+---------------+----------------+
+|lanai_bd_LOGIC_DUT2_0_0 | inst/Direct_Lookup_Table_n_D_1_out1_1_reg | 1024x8        | Block RAM      | 
++------------------------+-------------------------------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1514.289 ; gain = 908.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance inst/Direct_Lookup_Table_n_D_1_out1_1_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1514.289 ; gain = 908.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1772.957 ; gain = 1167.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1772.957 ; gain = 1167.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1772.957 ; gain = 1167.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1772.957 ; gain = 1167.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1773.961 ; gain = 1168.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1773.961 ; gain = 1168.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |     8|
+|2     |LUT2     |    33|
+|3     |RAMB18E1 |     1|
+|4     |FDCE     |    32|
++------+---------+------+
+
+Report Instance Areas: 
++------+---------------------+---------------+------+
+|      |Instance             |Module         |Cells |
++------+---------------------+---------------+------+
+|1     |top                  |               |    74|
+|2     |  inst               |LOGIC_DUT2     |    74|
+|3     |    u_Configuration2 |Configuration2 |    73|
++------+---------------------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1773.961 ; gain = 1168.051
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1773.961 ; gain = 1168.051
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1773.973 ; gain = 1168.051
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1787.996 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 9 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1898.344 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d72ca18c
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+24 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 1899.301 ; gain = 1294.434
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1899.301 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1/lanai_bd_LOGIC_DUT2_0_0.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1899.301 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file lanai_bd_LOGIC_DUT2_0_0_utilization_synth.rpt -pb lanai_bd_LOGIC_DUT2_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 16:53:48 2026...

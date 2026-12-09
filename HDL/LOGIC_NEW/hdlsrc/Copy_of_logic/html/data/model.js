@@ -1,0 +1,1 @@
+var modelInfo = {model:"logic"};var modelHierarchy=[{model:"logic",relativePath:"_internal.html",parent:"null"},];var AddCode = true;var rptComponent = "HDL";

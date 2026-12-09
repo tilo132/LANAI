@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  9 16:53:04 2026
+# Process ID         : 11576
+# Current directory  : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1
+# Command line       : vivado.exe -log lanai_bd_LOGIC_DUT2_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lanai_bd_LOGIC_DUT2_0_0.tcl
+# Log file           : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1/lanai_bd_LOGIC_DUT2_0_0.vds
+# Journal file       : C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.runs/lanai_bd_LOGIC_DUT2_0_0_synth_1\vivado.jou
+# Running On         : IDEAPAD-5i
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16890 MB
+# Swap memory        : 10658 MB
+# Total Virtual      : 27548 MB
+# Available Virtual  : 3641 MB
+#-----------------------------------------------------------
+source lanai_bd_LOGIC_DUT2_0_0.tcl -notrace

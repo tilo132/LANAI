@@ -58,6 +58,7 @@ if {$::dispatch::connected} {
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
 set_param chipscope.maxJobs 3
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
@@ -73,8 +74,11 @@ set_property ip_output_repo c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog -library xil_defaultlib c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/hdl/lanai_bd_wrapper.v
+add_files c:/UDC/Master/LANAI/LANAI/tuningWord.coe
+read_verilog -library xil_defaultlib C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/hdl/lanai_bd_wrapper.v
 add_files C:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.srcs/sources_1/bd/lanai_bd/lanai_bd.bd
+set_property used_in_implementation false [get_files -all c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_c_counter_binary_0_0/lanai_bd_c_counter_binary_0_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/ip/lanai_bd_dist_mem_gen_0_0/lanai_bd_dist_mem_gen_0_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/UDC/Master/LANAI/LANAI/LANAI_vidado/LANAI_vidado.gen/sources_1/bd/lanai_bd/lanai_bd_ooc.xdc]
 
 OPTRACE "Adding files" END { }
